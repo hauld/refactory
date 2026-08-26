@@ -1,0 +1,45 @@
+{
+  "businessRules": [
+    {
+      "id": "BR-01",
+      "statement": "Healthy-credit orders below 250k release automatically",
+      "status": "approved",
+      "evidence": ["runtime-profile", "credit-control-review"]
+    },
+    {
+      "id": "BR-02",
+      "statement": "Orders above 250k require approval routing before release",
+      "status": "approved",
+      "evidence": ["source-line-8", "credit-control-review", "release-desk-sop"]
+    },
+    {
+      "id": "BR-03",
+      "statement": "Credit-blocked orders remain blocked by standard S/4 Credit Management",
+      "status": "standard-owned",
+      "evidence": ["s4-target-catalog"]
+    }
+  ],
+  "retireDetails": [
+    {
+      "id": "RET-01",
+      "statement": "Direct KNKK read",
+      "reason": "Classic credit model persistence should not be accessed directly in S/4"
+    },
+    {
+      "id": "RET-02",
+      "statement": "Custom exposure calculation using SKFOR and SSOBL",
+      "reason": "Exposure calculation belongs to S/4 Credit Management"
+    },
+    {
+      "id": "RET-03",
+      "statement": "Classic credit-check function module call",
+      "reason": "Replace with released extension/API pattern"
+    }
+  ],
+  "evidenceGaps": [
+    {
+      "id": "GAP-01",
+      "statement": "Sales org 2000 approval group mapping requires business confirmation"
+    }
+  ]
+}

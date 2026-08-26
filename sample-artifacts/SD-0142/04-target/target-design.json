@@ -1,0 +1,14 @@
+{
+  "recommendedOption": "standard-plus-thin-rule",
+  "standardCapabilities": ["S/4HANA Credit Management"],
+  "releasedApis": ["API_CREDIT_ACCOUNT_SRV"],
+  "extensionPoints": ["BAdI SD_SLS_CHECK_BEFORE_SAVE"],
+  "customObjects": ["ZCL_SD_RELEASE_RULE"],
+  "configuration": ["Approval group mapping by sales organization"],
+  "retiredObjects": ["ZCREDIT_ROUTE", "Z_SEND_APPROVAL"],
+  "rejectedOptions": [
+    {"option": "port-ecc-code", "reason": "Carries obsolete credit model into S/4"},
+    {"option": "rewrite-equivalent", "reason": "Recreates standard-owned exposure behavior"},
+    {"option": "side-by-side-service", "reason": "Unnecessary for this in-system save decision"}
+  ]
+}

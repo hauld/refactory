@@ -1,0 +1,11 @@
+{
+  "caseId": "SD-0142",
+  "monthlyExecutions": 18700,
+  "topCallers": [
+    {"object": "VA01", "share": 0.41},
+    {"object": "VA02", "share": 0.30},
+    {"object": "ZSD_BATCH_RELEASE", "share": 0.24},
+    {"object": "BAPI_SALESORDER_CREATEFROMDAT2", "share": 0.05}
+  ],
+  "traceEvidence": ["ST12-2026-08-18", "SAT-2026-08-19"]
+}

@@ -1,0 +1,23 @@
+{
+  "nodes": [
+    {"id": "ZSD_CREDIT_RELEASE", "kind": "custom-code", "decision": "refactor"},
+    {"id": "MV45AFZZ", "kind": "classic-exit", "decision": "replace-hook"},
+    {"id": "ZSD_BATCH_RELEASE", "kind": "custom-code", "decision": "review-caller"},
+    {"id": "KNKK", "kind": "classic-table", "decision": "remove"},
+    {"id": "SD_ORDER_CREDIT_CHECK", "kind": "function-module", "decision": "replace"},
+    {"id": "ZCREDIT_ROUTE", "kind": "custom-table", "decision": "replace-with-config"},
+    {"id": "Z_SEND_APPROVAL", "kind": "custom-function", "decision": "replace"},
+    {"id": "S4 Credit Management", "kind": "standard-capability", "decision": "adopt"},
+    {"id": "BAdI SD_SLS_CHECK_BEFORE_SAVE", "kind": "extension-point", "decision": "implement"}
+  ],
+  "edges": [
+    {"from": "MV45AFZZ", "to": "ZSD_CREDIT_RELEASE", "kind": "perform", "risk": "high"},
+    {"from": "ZSD_BATCH_RELEASE", "to": "ZSD_CREDIT_RELEASE", "kind": "call", "risk": "medium"},
+    {"from": "ZSD_CREDIT_RELEASE", "to": "KNKK", "kind": "sql-read", "risk": "p1"},
+    {"from": "ZSD_CREDIT_RELEASE", "to": "SD_ORDER_CREDIT_CHECK", "kind": "function-call", "risk": "p1"},
+    {"from": "ZSD_CREDIT_RELEASE", "to": "ZCREDIT_ROUTE", "kind": "sql-read", "risk": "medium"},
+    {"from": "ZSD_CREDIT_RELEASE", "to": "Z_SEND_APPROVAL", "kind": "function-call", "risk": "medium"},
+    {"from": "KNKK", "to": "S4 Credit Management", "kind": "standard-replacement", "risk": "low"},
+    {"from": "ZSD_CREDIT_RELEASE", "to": "BAdI SD_SLS_CHECK_BEFORE_SAVE", "kind": "target-hook", "risk": "low"}
+  ]
+}

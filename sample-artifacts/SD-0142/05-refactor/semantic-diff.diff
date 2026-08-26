@@ -1,0 +1,10 @@
+- SELECT SINGLE * FROM knkk INTO ls_knkk
+-   WHERE kunnr = vbak-kunnr
+-     AND kkber = '1000'.
+- lv_exposure = ls_knkk-skfor + ls_knkk-ssobl.
+- IF vbak-netwr > 250000 OR lv_exposure > ls_knkk-klimk.
++ IF order-net_amount > gc_high_value.
+    result-requires_approval = abap_true.
+  ENDIF.
+- CALL FUNCTION 'SD_ORDER_CREDIT_CHECK'
+- CALL FUNCTION 'Z_SEND_APPROVAL'

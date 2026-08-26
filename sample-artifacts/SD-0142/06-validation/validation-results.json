@@ -1,0 +1,12 @@
+{
+  "summary": {"pass": 5, "fail": 1, "blocked": 0},
+  "results": [
+    {"id": "BR-01", "result": "pass"},
+    {"id": "BR-02", "result": "pass"},
+    {"id": "BR-03", "result": "pass"},
+    {"id": "BR-04", "result": "pass"},
+    {"id": "CFG-05", "result": "fail", "reason": "Target config maps sales org 2000 to CREDIT_A"},
+    {"id": "NEW-06", "result": "pass"}
+  ],
+  "atc": {"p1": 0, "p2": 0, "info": 2}
+}

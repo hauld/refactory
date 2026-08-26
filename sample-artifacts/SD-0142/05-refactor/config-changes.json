@@ -1,0 +1,7 @@
+{
+  "approvalRouting": [
+    {"salesOrg": "1000", "approvalGroup": "CREDIT_A"},
+    {"salesOrg": "2000", "approvalGroup": "CREDIT_B", "status": "needs-confirmation"}
+  ],
+  "retiredTables": ["ZCREDIT_ROUTE"]
+}

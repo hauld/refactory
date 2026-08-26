@@ -1,0 +1,63 @@
+{
+  "name": "s4-abap-migration-workbench",
+  "caseType": "abap-r3-ecc-to-s4-selective-refactor",
+  "stages": [
+    {
+      "id": "01-case",
+      "label": "Open migration case",
+      "skill": "migration-case-discovery",
+      "primaryTools": ["adt.source.get", "adt.whereUsed.search", "runtime.trace.import", "adt.atc.run"],
+      "outputs": ["case-summary.json", "case-brief.md", "selection-rationale.md"],
+      "gate": "Object, owner, process, usage, and selection rationale are known or marked as evidence gaps."
+    },
+    {
+      "id": "02-code-intelligence",
+      "label": "Understand code",
+      "skill": "abap-code-intelligence",
+      "primaryTools": ["adt.source.get", "adt.whereUsed.search", "abap.sql.scan", "adt.atc.run"],
+      "outputs": ["source.abap", "dependency-graph.json", "findings.json", "runtime-profile.json"],
+      "gate": "Inbound callers, outbound dependencies, DB access, and S/4 readiness findings are captured."
+    },
+    {
+      "id": "03-intent",
+      "label": "Separate intent",
+      "skill": "business-intent-separation",
+      "primaryTools": [],
+      "outputs": ["intent-map.json", "business-rules.md", "retire-candidates.md", "evidence-gaps.md"],
+      "gate": "Approved business rules are separated from obsolete implementation details."
+    },
+    {
+      "id": "04-target",
+      "label": "Explore S/4 target",
+      "skill": "s4-target-architecture",
+      "primaryTools": ["s4.catalog.search"],
+      "outputs": ["target-design.json", "decision-matrix.md", "source-to-target-map.md"],
+      "gate": "Recommended target design identifies standard coverage, released extension points, and rejected options."
+    },
+    {
+      "id": "05-refactor",
+      "label": "Refactor",
+      "skill": "abap-refactor-generation",
+      "primaryTools": ["abap.patch.prepare", "adt.atc.run"],
+      "outputs": ["target-skeleton.abap", "semantic-diff.diff", "config-changes.json"],
+      "gate": "Patch only implements approved business intent and removes standard-owned legacy mechanics."
+    },
+    {
+      "id": "06-validation",
+      "label": "Validate behavior",
+      "skill": "abap-migration-validation",
+      "primaryTools": ["adt.atc.run", "abap.unit.run", "runtime.trace.import"],
+      "outputs": ["validation-plan.md", "test-scenarios.json", "validation-results.json"],
+      "gate": "Every approved business rule has validation evidence and release blockers are explicit."
+    },
+    {
+      "id": "07-release",
+      "label": "Ship with evidence",
+      "skill": "migration-release-evidence",
+      "primaryTools": ["transport.create"],
+      "outputs": ["release-package.md", "transport-request.json", "rollback-plan.md", "risk-register.md"],
+      "gate": "Release package includes rationale, removed objects, test status, risks, approvals, and rollback notes."
+    }
+  ],
+  "sampleCase": "../../sample-artifacts/SD-0142"
+}

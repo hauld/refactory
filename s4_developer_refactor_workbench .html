@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>S/4 Selective Refactor Workbench</title>
+<script src="https://cdn.jsdelivr.net/npm/d3@7"></script>
+<style>
+:root{
+  --bg:#f5f7fb;--panel:#fff;--line:#e4e8f0;--text:#172033;--muted:#6b7280;
+  --nav:#101828;--nav2:#1f2937;--purple:#6757e8;--purple2:#edeaff;--red:#d92d20;
+  --amber:#dc8a00;--green:#16845b;--blue:#2f6fed;--cyan:#0e7490;--shadow:0 10px 30px rgba(16,24,40,.07);
+}
+*{box-sizing:border-box} body{margin:0;font:13px/1.45 Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;background:var(--bg);color:var(--text)}
+button,input{font:inherit}.app{display:grid;grid-template-columns:220px 1fr;height:100vh;overflow:hidden}
+.sidebar{background:linear-gradient(180deg,#111827,#172033);color:#d9e0ea;padding:18px 12px;display:flex;flex-direction:column;gap:14px}
+.brand{display:flex;align-items:center;gap:10px;padding:4px 8px 16px}.brand .logo{width:34px;height:34px;border-radius:9px;background:#fff;color:#101828;display:grid;place-items:center;font-weight:800}.brand b{color:#fff;font-size:14px}.brand small{display:block;color:#98a2b3;font-size:10px}
+.case{border:1px solid #344054;border-radius:10px;padding:10px;background:#182230}.case .id{font-size:11px;color:#98a2b3}.case strong{display:block;color:#fff;margin:3px 0}.chip{display:inline-flex;align-items:center;border-radius:999px;padding:2px 7px;font-size:10px;font-weight:700}.chip.amber{background:#fff2cc;color:#8a5700}.chip.red{background:#fee4e2;color:#b42318}.chip.green{background:#dcfae6;color:#067647}.chip.blue{background:#e9efff;color:#1849a9}.chip.purple{background:#eeeaff;color:#5741d9}.chip.gray{background:#eef1f5;color:#475467}
+.nav{display:flex;flex-direction:column;gap:4px}.nav button{border:0;background:transparent;color:#cbd5e1;text-align:left;padding:9px 10px;border-radius:8px;cursor:pointer}.nav button:hover,.nav button.active{background:#2b2f4a;color:#fff}.nav button.active{box-shadow:inset 3px 0 0 #8b7cf6}.nav .n{display:inline-block;width:24px;color:#98a2b3}
+.bottom{margin-top:auto;border-top:1px solid #344054;padding-top:12px;font-size:11px;color:#98a2b3}
+.main{display:grid;grid-template-rows:58px 1fr;min-width:0}.topbar{background:#fff;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:0 18px}.crumb{font-size:12px;color:var(--muted)}.crumb b{color:var(--text)}.top-actions{display:flex;gap:8px}.btn{border:1px solid var(--line);background:#fff;border-radius:8px;padding:7px 10px;cursor:pointer}.btn.primary{background:#6757e8;color:#fff;border-color:#6757e8}.btn.ghost{background:#f8f9fc}.content{overflow:auto;padding:14px}.view{display:none}.view.active{display:block}.titleRow{display:flex;align-items:flex-start;justify-content:space-between;margin-bottom:12px}.titleRow h1{font-size:19px;margin:0}.titleRow p{margin:3px 0 0;color:var(--muted);font-size:12px}.kpis{display:grid;grid-template-columns:repeat(6,minmax(125px,1fr));gap:8px;margin-bottom:10px}.kpi{background:#fff;border:1px solid var(--line);border-radius:10px;padding:10px}.kpi span{display:block;font-size:10px;color:var(--muted);text-transform:uppercase;letter-spacing:.04em}.kpi b{font-size:18px}.kpi em{font-style:normal;font-size:10px;color:var(--muted)}
+.grid{display:grid;gap:10px}.grid.main3{grid-template-columns:1.16fr 1.05fr .82fr}.panel{background:var(--panel);border:1px solid var(--line);border-radius:12px;box-shadow:var(--shadow);overflow:hidden;min-width:0}.ph{height:40px;padding:0 11px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between}.ph strong{font-size:12px}.ph .sub{font-size:10px;color:var(--muted)}.pb{padding:10px}.toolbar{display:flex;gap:6px;align-items:center}.mini{border:1px solid var(--line);background:#fff;border-radius:6px;padding:4px 7px;font-size:10px}.editor{display:grid;grid-template-columns:42px 1fr;font:11px/1.5 ui-monospace,SFMono-Regular,Menlo,monospace;background:#0d1117;color:#d8dee9;height:320px;overflow:auto}.ln{background:#111820;color:#59636f;text-align:right;padding:10px 8px;white-space:pre}.code{padding:10px;white-space:pre}.kw{color:#c792ea}.fn{color:#82aaff}.str{color:#c3e88d}.warnline{display:block;background:rgba(217,45,32,.16);margin:0 -10px;padding:0 10px;border-left:3px solid #ef4444}.hintline{display:block;background:rgba(47,111,237,.13);margin:0 -10px;padding:0 10px;border-left:3px solid #4f7df3}.tabs{display:flex;border-bottom:1px solid var(--line);background:#fbfcfe}.tab{padding:8px 10px;font-size:11px;cursor:pointer;border-bottom:2px solid transparent}.tab.active{border-bottom-color:var(--purple);color:var(--purple);font-weight:700}
+.finding{padding:9px;border:1px solid var(--line);border-radius:9px;margin-bottom:7px;cursor:pointer}.finding:hover{border-color:#bbb4fb;background:#fbfaff}.finding .row{display:flex;justify-content:space-between;gap:8px}.finding b{font-size:11px}.finding p{font-size:10px;color:var(--muted);margin:5px 0}.finding .meta{display:flex;gap:5px;flex-wrap:wrap}.score{font-size:22px;font-weight:800}.meter{height:7px;background:#eef1f5;border-radius:999px;overflow:hidden;margin:7px 0}.meter i{display:block;height:100%;background:var(--green)}
+.agent{display:flex;flex-direction:column;height:100%}.chat{padding:10px;display:flex;flex-direction:column;gap:8px;min-height:360px}.msg{max-width:94%;border-radius:10px;padding:8px 9px;font-size:11px}.msg.ai{background:#f3f1ff;border:1px solid #e4e0ff}.msg.user{align-self:flex-end;background:#eef4ff;border:1px solid #d6e4ff}.suggestions{display:grid;gap:5px}.suggestions button{border:1px solid #ddd8ff;background:#fff;border-radius:7px;padding:6px;text-align:left;color:#4f3fd1;font-size:10px;cursor:pointer}.ask{border-top:1px solid var(--line);padding:8px;display:flex;gap:6px}.ask input{flex:1;border:1px solid var(--line);border-radius:8px;padding:7px}.ask button{border:0;background:var(--purple);color:#fff;border-radius:8px;width:34px}
+.graphWrap{height:510px;position:relative}.graphWrap svg{width:100%;height:100%}.legend{position:absolute;left:10px;bottom:10px;background:rgba(255,255,255,.94);border:1px solid var(--line);border-radius:8px;padding:7px;font-size:10px;display:flex;gap:10px}.dot{width:8px;height:8px;border-radius:50%;display:inline-block;margin-right:3px}.graphControls{position:absolute;right:10px;top:10px;display:flex;gap:5px}.nodeDetail{padding:10px;border-left:1px solid var(--line);background:#fff}.split{display:grid;grid-template-columns:1fr 270px}.detailList{display:grid;gap:7px}.detailList div{border-bottom:1px solid var(--line);padding-bottom:6px}.detailList label{font-size:9px;color:var(--muted);text-transform:uppercase}.detailList b{display:block;font-size:11px;margin-top:2px}
+.diff{display:grid;grid-template-columns:1fr 1fr;gap:0;height:480px}.diffcol{min-width:0}.diffcol+.diffcol{border-left:1px solid #2a3441}.diffhead{height:34px;padding:8px 10px;background:#151c25;color:#b7c0cb;border-bottom:1px solid #2a3441;font-size:10px}.diffcode{height:446px;overflow:auto;background:#0d1117;color:#d8dee9;padding:10px;white-space:pre;font:10.5px/1.52 ui-monospace,SFMono-Regular,Menlo,monospace}.minus{background:rgba(248,81,73,.17);display:block}.plus{background:rgba(46,160,67,.17);display:block}.decision{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}.choice{border:1px solid var(--line);border-radius:10px;padding:10px;background:#fff}.choice.reco{border:2px solid var(--purple);background:#fbfaff}.choice h3{font-size:12px;margin:0 0 4px}.choice p{font-size:10px;color:var(--muted);min-height:42px}.choice .foot{display:flex;justify-content:space-between;font-size:10px}.architecture{display:grid;grid-template-columns:1fr 28px 1fr;align-items:center;gap:8px}.archbox{border:1px solid var(--line);border-radius:10px;padding:12px}.archbox h3{margin:0 0 8px;font-size:12px}.architem{padding:7px;border:1px solid var(--line);border-radius:7px;margin:5px 0;font-size:10px}.arrow{text-align:center;font-size:22px;color:var(--purple)}
+.tests{width:100%;border-collapse:collapse}.tests th,.tests td{padding:8px;border-bottom:1px solid var(--line);font-size:10px;text-align:left}.tests th{color:var(--muted);font-weight:600;background:#fafbfc}.status{font-weight:700}.pass{color:var(--green)}.fail{color:var(--red)}.progress{height:6px;background:#e9edf2;border-radius:9px;overflow:hidden}.progress i{height:100%;display:block;background:var(--green)}
+.activity{display:grid;grid-template-columns:repeat(7,1fr);gap:8px;align-items:start}.step{position:relative;border:1px solid var(--line);border-radius:10px;background:#fff;padding:10px;min-height:135px}.step:not(:last-child):after{content:'›';position:absolute;right:-11px;top:52px;color:#8b93a1;font-size:20px;z-index:2}.step .num{width:22px;height:22px;border-radius:50%;display:grid;place-items:center;background:var(--purple2);color:var(--purple);font-weight:800;font-size:10px}.step h3{font-size:11px;margin:8px 0 4px}.step p{font-size:9.5px;color:var(--muted);margin:0}.step .actor{margin-top:8px;font-size:9px;color:#4f3fd1}.flowNote{margin-top:10px;background:#fff;border:1px dashed #bbb4fb;border-radius:10px;padding:10px;font-size:11px;color:#4b5563}
+@media(max-width:1200px){.kpis{grid-template-columns:repeat(3,1fr)}.grid.main3{grid-template-columns:1fr 1fr}.grid.main3>.panel:last-child{grid-column:1/-1}.activity{grid-template-columns:repeat(4,1fr)}}
+</style>
+</head>
+<body>
+<div class="app">
+  <aside class="sidebar">
+    <div class="brand"><div class="logo">S4</div><div><b>Refactor Workbench</b><small>Selective ECC → S/4</small></div></div>
+    <div class="case"><div class="id">MIGRATION CASE · SD-0142</div><strong>ZSD_CREDIT_RELEASE</strong><span class="chip amber">Selective refactor</span></div>
+    <div class="nav" id="nav">
+      <button class="active" data-view="cockpit"><span class="n">01</span>Refactor Cockpit</button>
+      <button data-view="dependencies"><span class="n">02</span>Dependency Graph</button>
+      <button data-view="code"><span class="n">03</span>Code & Diff</button>
+      <button data-view="target"><span class="n">04</span>Target Design</button>
+      <button data-view="validation"><span class="n">05</span>Tests & Validation</button>
+      <button data-view="activity"><span class="n">06</span>Developer Flow</button>
+    </div>
+    <div class="bottom">Greenfield rule:<br><b style="color:#fff">preserve intent, not implementation.</b><br><br>ECC is evidence. S/4 clean-core is the target.</div>
+  </aside>
+
+  <main class="main">
+    <header class="topbar">
+      <div class="crumb">Workspace / Sales / Credit Management / <b>ZSD_CREDIT_RELEASE</b></div>
+      <div class="top-actions"><button class="btn ghost">↗ Open in ADT</button><button class="btn">Share</button><button class="btn primary">Create refactor branch</button></div>
+    </header>
+    <section class="content">
+
+      <div id="cockpit" class="view active">
+        <div class="titleRow"><div><h1>Refactor Cockpit</h1><p>Understand the ECC implementation, isolate business intent, and build the smallest clean-core S/4 solution.</p></div><div><span class="chip green">Business intent approved</span> <span class="chip purple">AI analysis ready</span></div></div>
+        <div class="kpis">
+          <div class="kpi"><span>Objects in case</span><b>7</b><em>3 code · 2 tables · 2 exits</em></div>
+          <div class="kpi"><span>Direct dependencies</span><b>18</b><em>6 high coupling</em></div>
+          <div class="kpi"><span>ATC findings</span><b style="color:var(--red)">12</b><em>4 priority 1</em></div>
+          <div class="kpi"><span>Standard coverage</span><b>68%</b><em>S/4 Credit Mgmt</em></div>
+          <div class="kpi"><span>Reuse recommendation</span><b>32%</b><em>retain only routing logic</em></div>
+          <div class="kpi"><span>Estimated effort</span><b>3.5d</b><em>down from 9d rewrite</em></div>
+        </div>
+        <div class="grid main3">
+          <div class="panel">
+            <div class="ph"><div><strong>ECC source · ZSD_CREDIT_RELEASE</strong><div class="sub">Program · package ZSD_LEGACY</div></div><div class="toolbar"><button class="mini">Explain</button><button class="mini">Trace selection</button></div></div>
+            <div class="editor"><div class="ln">101\n102\n103\n104\n105\n106\n107\n108\n109\n110\n111\n112\n113\n114\n115\n116</div><div class="code"><span class="kw">FORM</span> <span class="fn">check_credit_release</span>.
+<span class="warnline">  SELECT SINGLE * FROM knkk INTO ls_knkk</span>
+<span class="warnline">    WHERE kunnr = vbak-kunnr AND kkber = '1000'.</span>
+
+  lv_exposure = ls_knkk-skfor + ls_knkk-ssobl.
+
+<span class="hintline">  IF vbak-netwr &gt; 250000 OR lv_exposure &gt; ls_knkk-klimk.</span>
+<span class="hintline">    PERFORM route_for_approval USING vbak-vbeln.</span>
+  ENDIF.
+
+<span class="warnline">  CALL FUNCTION 'SD_ORDER_CREDIT_CHECK'</span>
+    EXPORTING vbeln = vbak-vbeln.
+
+<span class="kw">ENDFORM</span>.</div></div>
+            <div class="tabs"><div class="tab active">Intent</div><div class="tab">Callers</div><div class="tab">History</div><div class="tab">Usage</div></div>
+            <div class="pb" style="font-size:11px"><b>Extracted business intent</b><p style="color:var(--muted);margin:5px 0">Orders above €250k, or orders breaching credit exposure, require approval routing before release. In S/4, exposure calculation should be delegated to standard Credit Management; only the custom approval-routing rule remains unique.</p></div>
+          </div>
+          <div class="panel">
+            <div class="ph"><div><strong>Refactoring findings</strong><div class="sub">Prioritized by migration risk × business relevance</div></div><button class="mini">12 findings</button></div>
+            <div class="pb">
+              <div class="finding"><div class="row"><b>Direct KNKK access is obsolete</b><span class="chip red">P1</span></div><p>Classic credit master data semantics no longer match the S/4 target.</p><div class="meta"><span class="chip gray">Data model</span><span class="chip gray">Line 102</span><span class="chip purple">Replace</span></div></div>
+              <div class="finding"><div class="row"><b>Credit calculation duplicates S/4 standard</b><span class="chip red">P1</span></div><p>Do not port exposure calculation. Use FSCM Credit Management behavior.</p><div class="meta"><span class="chip gray">Fit-to-standard</span><span class="chip green">Retire 18 LOC</span></div></div>
+              <div class="finding"><div class="row"><b>Approval threshold is genuine custom intent</b><span class="chip amber">Keep</span></div><p>€250k routing rule is confirmed by business owner and absent from target configuration.</p><div class="meta"><span class="chip gray">Business rule</span><span class="chip blue">Refactor</span></div></div>
+              <div class="finding"><div class="row"><b>Function module call has target alternative</b><span class="chip amber">P2</span></div><p>Replace procedural credit-check call with released extension/API pattern.</p><div class="meta"><span class="chip gray">API</span><span class="chip purple">Architecture</span></div></div>
+              <div class="finding"><div class="row"><b>Z table dependency can be removed</b><span class="chip green">Simplify</span></div><p>ZCREDIT_ROUTE contains only approval-group mapping; move to maintainable configuration.</p><div class="meta"><span class="chip gray">Z table</span><span class="chip green">-1 object</span></div></div>
+            </div>
+          </div>
+          <div class="panel agent">
+            <div class="ph"><div><strong>Refactoring Agent</strong><div class="sub">Grounded in this case</div></div><span class="chip green">Ready</span></div>
+            <div class="chat">
+              <div class="msg ai"><b>Recommended approach</b><br>Keep only the approval-routing rule. Replace custom exposure calculation and classic credit check with S/4 standard behavior.</div>
+              <div class="msg ai">This reduces the target from <b>74 LOC + 2 Z objects</b> to approximately <b>24 LOC + configuration</b>.</div>
+              <div class="suggestions"><button onclick="addChat('Show why KNKK can be removed')">Why can KNKK be removed?</button><button onclick="addChat('Generate clean-core target skeleton')">Generate target skeleton</button><button onclick="addChat('Show impacted test cases')">Show impacted tests</button><button onclick="addChat('Challenge this recommendation')">Challenge recommendation</button></div>
+              <div id="chatTail"></div>
+            </div>
+            <div class="ask"><input id="askInput" placeholder="Ask about this migration case…"><button onclick="sendAsk()">➤</button></div>
+          </div>
+        </div>
+      </div>
+
+      <div id="dependencies" class="view">
+        <div class="titleRow"><div><h1>Dependency Graph</h1><p>Interactive D3 graph showing what should disappear, what stays, and where the retained business rule moves in S/4.</p></div><div><span class="chip red">6 risky edges</span> <span class="chip green">3 removable objects</span></div></div>
+        <div class="panel split">
+          <div class="graphWrap"><svg id="depGraph"></svg><div class="graphControls"><button class="mini" onclick="resetGraph()">Reset</button><button class="mini" onclick="toggleTarget()">Target overlay</button></div><div class="legend"><span><i class="dot" style="background:#6757e8"></i>ECC custom</span><span><i class="dot" style="background:#d92d20"></i>obsolete/risky</span><span><i class="dot" style="background:#16845b"></i>S/4 target</span><span><i class="dot" style="background:#667085"></i>standard dependency</span></div></div>
+          <aside class="nodeDetail"><strong id="ndTitle">ZSD_CREDIT_RELEASE</strong><p id="ndDesc" style="font-size:10px;color:var(--muted)">Central ECC program implementing credit-release checks.</p><div class="detailList"><div><label>Decision</label><b id="ndDecision">Selective refactor</b></div><div><label>Inbound callers</label><b id="ndIn">3</b></div><div><label>Outbound dependencies</label><b id="ndOut">6</b></div><div><label>Risk</label><b id="ndRisk">High</b></div><div><label>Target</label><b id="ndTarget">BAdI + S/4 Credit Management</b></div></div><hr style="border:0;border-top:1px solid var(--line);margin:12px 0"><button class="btn primary" style="width:100%">Focus code</button></aside>
+        </div>
+      </div>
+
+      <div id="code" class="view">
+        <div class="titleRow"><div><h1>Code & Refactor Diff</h1><p>Keep the business rule visible while aggressively deleting ECC implementation details.</p></div><div><span class="chip green">50 LOC removed</span> <span class="chip blue">26 LOC target</span></div></div>
+        <div class="panel">
+          <div class="ph"><strong>Semantic diff · ECC implementation → proposed S/4 implementation</strong><div class="toolbar"><button class="mini">Explain diff</button><button class="mini">Apply patch</button><button class="mini">Open test</button></div></div>
+          <div class="diff">
+            <div class="diffcol"><div class="diffhead">ECC · ZSD_CREDIT_RELEASE</div><div class="diffcode"><span class="minus">FORM check_credit_release.</span>
+<span class="minus">  SELECT SINGLE * FROM knkk INTO ls_knkk</span>
+<span class="minus">   WHERE kunnr = vbak-kunnr</span>
+<span class="minus">     AND kkber = '1000'.</span>
+<span class="minus"></span>
+<span class="minus">  lv_exposure = ls_knkk-skfor</span>
+<span class="minus">              + ls_knkk-ssobl.</span>
+
+  IF vbak-netwr &gt; 250000
+<span class="minus">     OR lv_exposure &gt; ls_knkk-klimk.</span>
+    PERFORM route_for_approval
+      USING vbak-vbeln.
+  ENDIF.
+
+<span class="minus">  CALL FUNCTION 'SD_ORDER_CREDIT_CHECK'</span>
+<span class="minus">    EXPORTING vbeln = vbak-vbeln.</span>
+<span class="minus">ENDFORM.</span>
+
+<span class="minus">FORM route_for_approval USING iv_vbeln.</span>
+<span class="minus">  SELECT SINGLE approver_group</span>
+<span class="minus">    FROM zcredit_route ...</span>
+<span class="minus">  CALL FUNCTION 'Z_SEND_APPROVAL'.</span>
+<span class="minus">ENDFORM.</span></div></div>
+            <div class="diffcol"><div class="diffhead">S/4 target · ZCL_SD_RELEASE_RULE</div><div class="diffcode"><span class="plus">METHOD if_sd_release_rule~evaluate.</span>
+<span class="plus">  " Credit exposure handled by standard</span>
+<span class="plus">  " S/4 Credit Management.</span>
+
+<span class="plus">  IF order-net_amount &gt; gc_high_value.</span>
+<span class="plus">    result-requires_approval = abap_true.</span>
+<span class="plus">    result-approval_group =</span>
+<span class="plus">      config-&gt;get_approval_group(</span>
+<span class="plus">        sales_org = order-sales_org ).</span>
+<span class="plus">  ENDIF.</span>
+
+<span class="plus">ENDMETHOD.</span>
+
+<span class="plus">" No direct KNKK read</span>
+<span class="plus">" No custom exposure calculation</span>
+<span class="plus">" No classic credit-check FM</span>
+<span class="plus">" No Z mapping table</span>
+<span class="plus">" Routing config is externally maintainable</span>
+</div></div>
+          </div>
+        </div>
+      </div>
+
+      <div id="target" class="view">
+        <div class="titleRow"><div><h1>Target Design Canvas</h1><p>Compare implementation strategies before writing code. The workbench favors released extension points and fewer custom artifacts.</p></div><span class="chip green">Architecture reviewed</span></div>
+        <div class="decision">
+          <div class="choice"><span class="chip gray">A</span><h3>Port ECC code</h3><p>Move the old program and adapt incompatible APIs.</p><div class="foot"><span>Effort 9d</span><b style="color:var(--red)">Poor clean core</b></div></div>
+          <div class="choice"><span class="chip gray">B</span><h3>Rewrite equivalent</h3><p>Recreate the same technical behavior with newer APIs.</p><div class="foot"><span>Effort 6d</span><b style="color:var(--amber)">Over-customized</b></div></div>
+          <div class="choice reco"><span class="chip purple">Recommended</span><h3>Standard + thin rule</h3><p>Use S/4 Credit Management and keep only custom approval routing.</p><div class="foot"><span>Effort 3.5d</span><b style="color:var(--green)">Clean-core fit</b></div></div>
+          <div class="choice"><span class="chip gray">D</span><h3>Side-by-side service</h3><p>Externalize approval routing into a BTP service.</p><div class="foot"><span>Effort 7d</span><b style="color:var(--blue)">Possible later</b></div></div>
+        </div>
+        <div class="panel" style="margin-top:10px"><div class="ph"><strong>Architecture transformation</strong><button class="mini">Show rationale</button></div><div class="pb architecture">
+          <div class="archbox"><h3>ECC implementation</h3><div class="architem">ZSD_CREDIT_RELEASE</div><div class="architem">Direct KNKK read</div><div class="architem">Custom exposure calculation</div><div class="architem">SD_ORDER_CREDIT_CHECK FM</div><div class="architem">ZCREDIT_ROUTE table</div><div class="architem">Z_SEND_APPROVAL FM</div></div>
+          <div class="arrow">→</div>
+          <div class="archbox"><h3>S/4 clean-core target</h3><div class="architem" style="border-color:#a6e3c7">S/4 Credit Management · standard</div><div class="architem" style="border-color:#bdb5ff">Released enhancement / BAdI</div><div class="architem" style="border-color:#bdb5ff">Thin approval-threshold rule</div><div class="architem" style="border-color:#a6e3c7">Maintainable routing configuration</div><div class="architem" style="border-color:#a6e3c7">Standard workflow / event integration</div></div>
+        </div></div>
+      </div>
+
+      <div id="validation" class="view">
+        <div class="titleRow"><div><h1>Tests & Validation</h1><p>Tests are generated from approved business intent, not from accidental ECC implementation behavior.</p></div><div><button class="btn">Generate missing tests</button> <button class="btn primary">Run validation pack</button></div></div>
+        <div class="kpis"><div class="kpi"><span>Business scenarios</span><b>8</b><em>6 inherited · 2 new</em></div><div class="kpi"><span>Passing</span><b style="color:var(--green)">7</b><em>87.5%</em></div><div class="kpi"><span>Regression gaps</span><b style="color:var(--red)">1</b><em>approval-group mapping</em></div><div class="kpi"><span>ATC target</span><b style="color:var(--green)">0 P1</b><em>2 informational</em></div><div class="kpi"><span>Custom objects</span><b>2</b><em>from 7</em></div><div class="kpi"><span>Traceability</span><b>100%</b><em>intent → code → test</em></div></div>
+        <div class="panel"><div class="ph"><strong>Validation pack · Credit Release</strong><span class="chip purple">Derived from business intent</span></div><table class="tests"><thead><tr><th>Scenario</th><th>Source</th><th>ECC expected</th><th>S/4 target</th><th>Result</th><th>Trace</th></tr></thead><tbody>
+          <tr><td>Order €100k, healthy credit</td><td>Usage trace</td><td>Auto release</td><td>Auto release</td><td class="status pass">PASS</td><td>BR-01</td></tr>
+          <tr><td>Order €300k, healthy credit</td><td>Business rule</td><td>Approval</td><td>Approval</td><td class="status pass">PASS</td><td>BR-02</td></tr>
+          <tr><td>Order €50k, credit blocked</td><td>ECC trace</td><td>Credit block</td><td>Credit block</td><td class="status pass">PASS</td><td>STD-03</td></tr>
+          <tr><td>Order €300k + credit blocked</td><td>Consultant</td><td>Block + approval</td><td>Block + approval</td><td class="status pass">PASS</td><td>BR-04</td></tr>
+          <tr><td>Sales org 2000 routes to Group B</td><td>Z table evidence</td><td>Group B</td><td>Group A</td><td class="status fail">FAIL</td><td>CFG-05</td></tr>
+          <tr><td>Missing approval config</td><td>New target scenario</td><td>N/A</td><td>Safe fallback</td><td class="status pass">PASS</td><td>NEW-06</td></tr>
+        </tbody></table></div>
+      </div>
+
+      <div id="activity" class="view">
+        <div class="titleRow"><div><h1>Developer Refactoring Flow</h1><p>A workbench loop optimized for selective greenfield reuse instead of mass custom-code conversion.</p></div></div>
+        <div class="activity">
+          <div class="step"><div class="num">1</div><h3>Open migration case</h3><p>See object, business process, usage, owner, and why it was selected for review.</p><div class="actor">Developer + Discovery Agent</div></div>
+          <div class="step"><div class="num">2</div><h3>Understand code</h3><p>Navigate source, callers, DB access, enhancements, APIs, and runtime traces.</p><div class="actor">Code Intelligence Agent</div></div>
+          <div class="step"><div class="num">3</div><h3>Separate intent</h3><p>Mark business rules that must survive and implementation details that should die.</p><div class="actor">Developer + Consultant evidence</div></div>
+          <div class="step"><div class="num">4</div><h3>Explore S/4 target</h3><p>Compare standard coverage, released APIs, extension points, and side-by-side options.</p><div class="actor">Architecture Agent</div></div>
+          <div class="step"><div class="num">5</div><h3>Refactor</h3><p>Generate a minimal target skeleton, semantic diff, patches, and configuration changes.</p><div class="actor">Refactoring Agent</div></div>
+          <div class="step"><div class="num">6</div><h3>Validate behavior</h3><p>Run ATC, ABAP Unit, business scenarios, regression evidence, and trace checks.</p><div class="actor">Validation Agent</div></div>
+          <div class="step"><div class="num">7</div><h3>Ship with evidence</h3><p>Create transport/PR with rationale, removed objects, tests, risk, and rollback notes.</p><div class="actor">Release Agent</div></div>
+        </div>
+        <div class="flowNote"><b>Important:</b> the agent is not rewarded for converting more ECC code. It is rewarded for producing the smallest S/4 implementation that preserves approved business intent, passes validation, and follows the program's clean-core constraints.</div>
+      </div>
+
+    </section>
+  </main>
+</div>
+<script>
+const nav=[...document.querySelectorAll('#nav button')];
+nav.forEach(b=>b.addEventListener('click',()=>{nav.forEach(x=>x.classList.remove('active'));b.classList.add('active');document.querySelectorAll('.view').forEach(v=>v.classList.remove('active'));document.getElementById(b.dataset.view).classList.add('active');if(b.dataset.view==='dependencies')setTimeout(drawGraph,30)}));
+function addChat(q){const t=document.getElementById('chatTail');t.innerHTML=`<div class="msg user">${q}</div><div class="msg ai"><b>Case-aware answer</b><br>${q.includes('KNKK')?'KNKK access and exposure math are implementation details now covered by the S/4 credit model. The approved custom intent is only the approval-routing threshold.':q.includes('skeleton')?'I would create a thin released-extension implementation with one threshold rule, injected routing configuration, and no direct credit-master persistence access.':'I would trace each test to BR-02 (high-value approval), standard credit behavior, or routing configuration so deleted ECC code does not silently remove required behavior.'}</div>`}
+function sendAsk(){let i=document.getElementById('askInput');if(i.value.trim()){addChat(i.value);i.value=''}}
+let targetVisible=true, simulation;
+const nodes=[
+{id:'ZSD_CREDIT_RELEASE',type:'custom',decision:'Selective refactor',risk:'High',target:'Thin S/4 rule',desc:'Central ECC program implementing credit-release checks.'},
+{id:'MV45AFZZ',type:'custom',decision:'Retire hook',risk:'High',target:'Released enhancement',desc:'Classic sales-order user exit calling custom logic.'},
+{id:'KNKK',type:'risk',decision:'Remove dependency',risk:'High',target:'S/4 Credit Management',desc:'Classic credit-management persistence access.'},
+{id:'SD_ORDER_CREDIT_CHECK',type:'risk',decision:'Replace API',risk:'High',target:'Standard S/4 behavior',desc:'Legacy procedural credit-check function.'},
+{id:'ZCREDIT_ROUTE',type:'custom',decision:'Retire table',risk:'Medium',target:'Configuration',desc:'Custom mapping table for approval groups.'},
+{id:'Z_SEND_APPROVAL',type:'custom',decision:'Replace',risk:'Medium',target:'Workflow/event',desc:'Custom approval notification function.'},
+{id:'VBAK',type:'standard',decision:'Use released access',risk:'Low',target:'Sales order API',desc:'Sales document header data.'},
+{id:'ZSD_BATCH_RELEASE',type:'custom',decision:'Review caller',risk:'Medium',target:'TBD',desc:'Nightly job invoking release logic.'},
+{id:'S4 Credit Mgmt',type:'target',decision:'Adopt standard',risk:'Low',target:'Standard',desc:'Target standard credit-management capability.'},
+{id:'BAdI / Extension',type:'target',decision:'Implement',risk:'Low',target:'Released extension',desc:'Target extension point for the retained business rule.'},
+{id:'Approval Config',type:'target',decision:'Configure',risk:'Low',target:'Config artifact',desc:'Maintainable approval-routing configuration.'},
+{id:'Workflow/Event',type:'target',decision:'Adopt',risk:'Low',target:'Standard integration',desc:'Target approval workflow/event mechanism.'}
+];
+const links=[
+{source:'MV45AFZZ',target:'ZSD_CREDIT_RELEASE',kind:'risk'},{source:'ZSD_BATCH_RELEASE',target:'ZSD_CREDIT_RELEASE',kind:'normal'},{source:'ZSD_CREDIT_RELEASE',target:'KNKK',kind:'risk'},{source:'ZSD_CREDIT_RELEASE',target:'SD_ORDER_CREDIT_CHECK',kind:'risk'},{source:'ZSD_CREDIT_RELEASE',target:'ZCREDIT_ROUTE',kind:'normal'},{source:'ZSD_CREDIT_RELEASE',target:'Z_SEND_APPROVAL',kind:'normal'},{source:'ZSD_CREDIT_RELEASE',target:'VBAK',kind:'normal'},
+{source:'ZSD_CREDIT_RELEASE',target:'BAdI / Extension',kind:'target'},{source:'KNKK',target:'S4 Credit Mgmt',kind:'target'},{source:'SD_ORDER_CREDIT_CHECK',target:'S4 Credit Mgmt',kind:'target'},{source:'ZCREDIT_ROUTE',target:'Approval Config',kind:'target'},{source:'Z_SEND_APPROVAL',target:'Workflow/Event',kind:'target'}
+];
+function drawGraph(){
+ const el=document.getElementById('depGraph'); if(!el||el.dataset.drawn)return; el.dataset.drawn='1';
+ const w=el.clientWidth||850,h=el.clientHeight||510,svg=d3.select(el).attr('viewBox',[0,0,w,h]);
+ svg.append('defs').append('marker').attr('id','arrow').attr('viewBox','0 -5 10 10').attr('refX',18).attr('refY',0).attr('markerWidth',5).attr('markerHeight',5).attr('orient','auto').append('path').attr('d','M0,-5L10,0L0,5').attr('fill','#98a2b3');
+ const g=svg.append('g'); svg.call(d3.zoom().scaleExtent([.45,2.5]).on('zoom',e=>g.attr('transform',e.transform)));
+ const L=g.append('g').selectAll('line').data(links).join('line').attr('stroke',d=>d.kind==='risk'?'#e57373':d.kind==='target'?'#67b99a':'#c5cbd5').attr('stroke-width',d=>d.kind==='risk'?2:1.2).attr('stroke-dasharray',d=>d.kind==='target'?'5 4':null).attr('marker-end','url(#arrow)').attr('class',d=>d.kind==='target'?'targetLink':'');
+ const N=g.append('g').selectAll('g').data(nodes).join('g').attr('class',d=>'node node-'+d.type).style('cursor','pointer').on('click',(e,d)=>showNode(d)).call(d3.drag().on('start',dragstarted).on('drag',dragged).on('end',dragended));
+ N.append('circle').attr('r',d=>d.id==='ZSD_CREDIT_RELEASE'?19:14).attr('fill',d=>({custom:'#6757e8',risk:'#d92d20',target:'#16845b',standard:'#667085'})[d.type]).attr('stroke','#fff').attr('stroke-width',3);
+ N.append('text').text(d=>d.id).attr('x',d=>d.id==='ZSD_CREDIT_RELEASE'?24:19).attr('y',4).attr('font-size',10).attr('font-weight',d=>d.id==='ZSD_CREDIT_RELEASE'?700:600).attr('fill','#344054').style('paint-order','stroke').style('stroke','#fff').style('stroke-width','4px');
+ simulation=d3.forceSimulation(nodes).force('link',d3.forceLink(links).id(d=>d.id).distance(d=>d.kind==='target'?125:95).strength(.55)).force('charge',d3.forceManyBody().strength(-380)).force('center',d3.forceCenter(w/2,h/2)).force('collide',d3.forceCollide(44)).on('tick',()=>{L.attr('x1',d=>d.source.x).attr('y1',d=>d.source.y).attr('x2',d=>d.target.x).attr('y2',d=>d.target.y);N.attr('transform',d=>`translate(${d.x},${d.y})`)});
+ function dragstarted(e,d){if(!e.active)simulation.alphaTarget(.3).restart();d.fx=d.x;d.fy=d.y} function dragged(e,d){d.fx=e.x;d.fy=e.y} function dragended(e,d){if(!e.active)simulation.alphaTarget(0);d.fx=null;d.fy=null}
+}
+function showNode(d){document.getElementById('ndTitle').textContent=d.id;document.getElementById('ndDesc').textContent=d.desc;document.getElementById('ndDecision').textContent=d.decision;document.getElementById('ndRisk').textContent=d.risk;document.getElementById('ndTarget').textContent=d.target;const incoming=links.filter(l=>(l.target.id||l.target)===d.id).length,out=links.filter(l=>(l.source.id||l.source)===d.id).length;document.getElementById('ndIn').textContent=incoming;document.getElementById('ndOut').textContent=out}
+function toggleTarget(){targetVisible=!targetVisible;d3.selectAll('.node-target,.targetLink').style('opacity',targetVisible?1:0)}
+function resetGraph(){if(simulation)simulation.alpha(1).restart()}
+</script>
+</body></html>

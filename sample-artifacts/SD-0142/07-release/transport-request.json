@@ -1,0 +1,7 @@
+{
+  "caseId": "SD-0142",
+  "transport": null,
+  "status": "blocked",
+  "reason": "Validation scenario CFG-05 is failing",
+  "objects": ["ZCL_SD_RELEASE_RULE"]
+}

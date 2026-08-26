@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "id": "F-001",
+      "severity": "P1",
+      "title": "Direct KNKK access is obsolete",
+      "object": "ZSD_CREDIT_RELEASE",
+      "line": 2,
+      "recommendation": "Remove direct read and delegate credit exposure to S/4 Credit Management"
+    },
+    {
+      "id": "F-002",
+      "severity": "P1",
+      "title": "Credit calculation duplicates S/4 standard",
+      "object": "ZSD_CREDIT_RELEASE",
+      "line": 6,
+      "recommendation": "Do not port exposure calculation"
+    },
+    {
+      "id": "F-003",
+      "severity": "KEEP",
+      "title": "Approval threshold is custom business intent",
+      "object": "ZSD_CREDIT_RELEASE",
+      "line": 8,
+      "recommendation": "Preserve as thin approval-routing rule"
+    }
+  ]
+}

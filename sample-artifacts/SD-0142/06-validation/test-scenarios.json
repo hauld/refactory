@@ -1,0 +1,10 @@
+{
+  "scenarios": [
+    {"id": "BR-01", "name": "Order 100k, healthy credit", "expected": "auto-release"},
+    {"id": "BR-02", "name": "Order 300k, healthy credit", "expected": "approval-required"},
+    {"id": "BR-03", "name": "Order 50k, credit blocked", "expected": "credit-block"},
+    {"id": "BR-04", "name": "Order 300k plus credit blocked", "expected": "block-and-approval"},
+    {"id": "CFG-05", "name": "Sales org 2000 routes to Group B", "expected": "CREDIT_B"},
+    {"id": "NEW-06", "name": "Missing approval config", "expected": "safe-fallback"}
+  ]
+}

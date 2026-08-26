@@ -1,0 +1,18 @@
+{
+  "caseId": "SD-0142",
+  "object": "ZSD_CREDIT_RELEASE",
+  "objectType": "PROG",
+  "package": "ZSD_LEGACY",
+  "businessProcess": "Order to Cash / Credit Release",
+  "owner": "SD Platform Team",
+  "businessOwner": "Credit Control",
+  "selectionReason": "High runtime usage and S/4 readiness findings on classic credit management access",
+  "usage": {
+    "monthlyExecutions": 18700,
+    "topTransactions": ["VA01", "VA02", "BAPI_SALESORDER_CREATEFROMDAT2"],
+    "dialogShare": 0.71,
+    "backgroundShare": 0.24,
+    "rfcShare": 0.05
+  },
+  "status": "intent-approved"
+}
