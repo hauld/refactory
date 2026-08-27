@@ -18,7 +18,7 @@ Use this skill only after business intent and target architecture artifacts exis
 
 ## Purpose
 
-Produce the smallest target implementation that preserves approved business intent. The generated code should delete obsolete mechanics instead of recreating them with newer syntax.
+Produce the smallest target implementation that preserves approved business intent. Treat each object group or business slice as a bounded work order. The generated code should delete obsolete mechanics instead of recreating them with newer syntax.
 
 ## Tool Use
 
@@ -32,6 +32,7 @@ Produce the smallest target implementation that preserves approved business inte
 - `05-refactor/semantic-diff.diff`
 - `05-refactor/config-changes.json`
 - `05-refactor/refactor-notes.md`
+- `05-refactor/work-orders/WO-*.md`
 
 ## Guardrails
 
@@ -40,3 +41,6 @@ Produce the smallest target implementation that preserves approved business inte
 - Keep generated classes thin and explicit.
 - Include deletion candidates and configuration changes alongside code.
 - Preserve traceability from each code path to a business rule ID.
+- Each work order must include Summary, In Scope, Out of Scope, Requirements, Target Decisions, Affected Objects, and Validation Scenarios.
+- Assign stable `WO-` identifiers and include the trace block described in `../../references/traceability-contract.md`.
+- For an isolated low-risk fast-path case, a conversion manifest may replace a full work order, but it must still include assumptions, semantic diff, ATC, tests, and review status.

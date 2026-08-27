@@ -7,15 +7,16 @@ metadata:
 
 # ABAP Code Intelligence
 
-Use this skill after a migration case has a confirmed source object.
+Use this skill after a migration case has a confirmed source object or module scope.
 
 ## Purpose
 
-Build the technical evidence graph for the object under review. Capture source code, inbound callers, outbound dependencies, SQL access, enhancements, API calls, ATC findings, and runtime trace signals.
+Build the technical current-state graph for the object or module under review. Capture source code, inbound callers, outbound dependencies, SQL access, enhancements, API calls, ATC findings, and runtime trace signals.
 
 ## Inputs
 
 - `01-case/case-summary.json`
+- `01-case/current-state/source-manifest.json`
 - Seed source object and system.
 - Optional trace, ATC, and where-used exports.
 
@@ -41,3 +42,8 @@ Build the technical evidence graph for the object under review. Capture source c
 - Tag each dependency as `keep`, `replace`, `remove`, or `unknown`.
 - Mark direct table access, unreleased APIs, classic user exits, generated code, dynamic calls, and update tasks explicitly.
 - Preserve line numbers where available.
+- Assign stable `OBJ-` identifiers to source and target objects and `F-` identifiers to findings.
+- Keep raw tool output attached or referenced, but normalize the review-facing result into JSON with source, timestamp, status, and confidence.
+- For modules, distinguish object-level dependencies from business-capability relationships and identify the first safe work-order boundaries.
+
+The source snapshot remains the baseline for semantic comparison; do not treat every observed implementation detail as required behavior.

@@ -1,0 +1,30 @@
+{
+  "workspaceId": "WS-REFACTOR-001",
+  "name": "Refactor Factory Workspace",
+  "version": "1.0",
+  "description": "Shared workspace for traceable source-to-target refactoring",
+  "defaultMode": "fast",
+  "traceability": {
+    "minimum": "intent-change-validation-release",
+    "governedMatrix": true,
+    "evidenceStatuses": ["confirmed", "inferred", "missing", "contradicted"]
+  },
+  "sharedProfiles": [
+    "abap-r3-ecc",
+    "s4-abap",
+    "dotnet",
+    "abap-to-dotnet"
+  ],
+  "modules": [
+    {
+      "moduleId": "MOD-R3-S4",
+      "name": "R/3 to S/4HANA",
+      "template": "modules/r3-to-s4"
+    },
+    {
+      "moduleId": "MOD-R3-DOTNET",
+      "name": "R/3 to .NET",
+      "template": "modules/r3-to-dotnet"
+    }
+  ]
+}

@@ -11,7 +11,7 @@ Use this skill after code intelligence artifacts exist.
 
 ## Purpose
 
-Identify which behaviors must survive the migration and which implementation details should be deleted, replaced, or delegated to S/4 standard.
+Identify which behaviors must survive the migration and which implementation details should be deleted, replaced, or delegated to S/4 standard. Write requirements in business language and make them independently testable.
 
 ## Inputs
 
@@ -25,6 +25,7 @@ Identify which behaviors must survive the migration and which implementation det
 
 - `03-intent/intent-map.json`
 - `03-intent/business-rules.md`
+- `03-intent/acceptance-criteria.json`
 - `03-intent/retire-candidates.md`
 - `03-intent/evidence-gaps.md`
 
@@ -44,3 +45,7 @@ Use these labels in `intent-map.json`:
 - `obsolete-implementation`
 - `standard-owned-behavior`
 - `evidence-gap`
+
+Use stable `BR-` identifiers for business rules and `AC-` identifiers for acceptance criteria. Link each rule to the source findings, affected objects, and evidence items that support it.
+
+Do not create a separate rule for every object when one business rule spans a module. Create one rule and link it to all affected objects and later validation scenarios.

@@ -7,8 +7,8 @@ Objective: Secure adoption of the S/4 ABAP Migration Workbench skill pack as the
 Narrative arc:
 
 1. The program has a conversion risk: too much custom code, unclear business intent, and late semantic surprises.
-2. The workbench creates a repeatable business-safe flow from selected object to release package.
-3. Skills, ADT tools, and artifacts reduce dependency on hero analysis and ad hoc design reviews.
+2. The workbench runs one business-safe flow from source baseline to complete change and release; target slices are used only to resolve material uncertainty.
+3. Skills and ADT tools reduce analysis effort, while work orders and trace matrices appear only when scope or risk needs them.
 4. The operating model preserves business value, simplifies technology, improves clean-core fit, and accelerates throughput.
 5. Adoption can start with a low-risk pilot and scale into a program standard.
 
@@ -20,7 +20,7 @@ Slide list:
 4. Expected program impact.
 5. Controlled acceleration.
 6. Autonomy roadmap.
-7. Governance and evidence gates.
+7. Risk-sized governance and portfolio visibility.
 8. 30-day pilot plan.
 9. Decision ask.
 

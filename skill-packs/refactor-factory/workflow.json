@@ -1,0 +1,51 @@
+{
+  "name": "refactor-factory",
+  "version": "1.1",
+  "purpose": "Traceable software refactoring across source and target technology stacks",
+  "workspaceModel": {
+    "workspace": "Shared profiles, tool adapters, policies, and reporting context",
+    "module": "A bounded source-to-target modernization stream with pinned profiles and owners",
+    "case": "A business capability, object group, or business slice within a module",
+    "workOrder": "A bounded implementation and validation unit within a case"
+  },
+  "templates": {
+    "workspace": "templates/workspace-template/workspace.json",
+    "modules": {
+      "r3-to-s4": "templates/workspace-template/modules/r3-to-s4/module.json",
+      "r3-to-dotnet": "templates/workspace-template/modules/r3-to-dotnet/module.json"
+    }
+  },
+  "profileSelection": {
+    "required": ["sourceProfile", "targetProfile"],
+    "optional": ["mappingProfile", "domainProfile"],
+    "examples": [
+      {"sourceProfile": "abap-r3-ecc", "targetProfile": "s4-abap"},
+      {"sourceProfile": "abap-r3-ecc", "targetProfile": "dotnet", "mappingProfile": "abap-to-dotnet"},
+      {"sourceProfile": "dotnet", "targetProfile": "dotnet"}
+    ]
+  },
+  "interactionPolicy": "Run end to end from one request; ask only when missing information could materially change behavior, architecture, destructive scope, or release safety, and group related questions",
+  "artifactPolicy": "Create only artifacts that support execution, review, validation, or reporting",
+  "modes": {
+    "fast": {
+      "useWhen": "Isolated, understood, low-risk change",
+      "minimumArtifacts": ["case-manifest.json", "current-state/source-manifest.json", "target/change-manifest.json", "validation/results.json", "release/package.md"]
+    },
+    "governed": {
+      "useWhen": "Business-critical, cross-stack, multi-object, data/API, destructive, or weak-evidence change",
+      "additionalArtifacts": "Add intent, decisions, work orders, trace rows, and evidence only as needed for review"
+    }
+  },
+  "stages": [
+    {"id": "01-route", "skill": "refactor-case-routing", "typicalOutputs": ["case-manifest.json"]},
+    {"id": "02-source", "skill": "source-discovery", "typicalOutputs": ["current-state/source-manifest.json"], "conditionalOutputs": ["current-state/dependency-graph.json", "current-state/findings.json", "current-state/runtime-profile.json"]},
+    {"id": "03-intent", "skill": "intent-modeling", "when": "Business intent is non-obvious or governed traceability is needed", "typicalOutputs": ["intent/requirements.md", "intent/acceptance-criteria.json"]},
+    {"id": "04-target", "skill": "target-blueprint", "when": "The target choice is not mechanical", "typicalOutputs": ["blueprint/target-design.md", "blueprint/source-to-target-map.json"]},
+    {"id": "05-slice", "skill": "target-slice", "when": "A material target boundary or runtime behavior remains uncertain", "typicalOutputs": ["blueprint/target-slice.md"]},
+    {"id": "06-change", "skill": "complete-change-generation", "typicalOutputs": ["target/change-manifest.json", "target files"], "conditionalOutputs": ["work-orders/WO-*.md", "target/semantic-diff.diff"]},
+    {"id": "07-validate", "skill": "change-validation", "typicalOutputs": ["validation/results.json"], "conditionalOutputs": ["validation/scenarios.json", "validation/gaps.md"]},
+    {"id": "08-release", "skill": "release-trace", "typicalOutputs": ["release/package.md"], "conditionalOutputs": ["release/traceability-matrix.json", "release/rollback.md", "DuckDB projection"]}
+  ],
+  "minimumTrace": "intent or invariant -> change -> validation -> release",
+  "governedTrace": "BR/AC -> relevant finding -> target decision -> optional target slice -> work order/change -> VAL/VR -> REL"
+}

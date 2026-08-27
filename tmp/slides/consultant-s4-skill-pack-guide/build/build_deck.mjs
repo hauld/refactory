@@ -54,39 +54,39 @@ const STAGES = [
   ["2", "Understand code", "abap-code-intelligence", "Source, callers, SQL, ATC, traces"],
   ["3", "Separate intent", "business-intent-separation", "Rules to keep, mechanics to retire"],
   ["4", "Explore target", "s4-target-architecture", "Standard, APIs, BAdIs, side-by-side"],
-  ["5", "Refactor", "abap-refactor-generation", "Skeleton, semantic diff, config"],
+  ["5", "Generate change", "abap-refactor-generation", "Complete change; optional spike"],
   ["6", "Validate", "abap-migration-validation", "ATC, tests, scenarios, traces"],
-  ["7", "Ship evidence", "migration-release-evidence", "Transport, risk, rollback"]
+  ["7", "Release", "migration-release-evidence", "Release package; portfolio view"]
 ];
 
 const SLIDES = [
   {
     kicker: "CONSULTANT GUIDE",
     title: "Using the S/4 ABAP Migration Skill Pack",
-    subtitle: "A practical guide for steering evidence-led custom-code migration from ECC or R/3 to clean-core S/4HANA.",
-    moment: "Consultants approve intent.\nSkills produce evidence.",
-    notes: "Position the pack as an operating model, not as autonomous code conversion.",
+    subtitle: "A practical guide for steering business-safe custom-code modernization from ECC or R/3 to clean-core S/4HANA.",
+    moment: "Preserve intent.\nGenerate the change.\nValidate the result.",
+    notes: "Position the pack as one end-to-end request with risk-sized review.",
     sources: ["pack", "sample"],
     layout: "cover"
   },
   {
     kicker: "OPERATING MODEL",
-    title: "The pack turns migration work into evidence handoffs",
-    subtitle: "Each stage has a narrow skill, a tool-backed evidence source, and explicit artifacts for the next decision.",
+    title: "One request runs the lightest safe migration path",
+    subtitle: "Skills continue end to end and ask only when an answer could change business behavior, architecture, destructive scope, or release safety.",
     cards: [
-      ["Skills", "Stage-specific instructions guide what to inspect, what to decide, and what artifacts to produce."],
+      ["Skills", "Focused instructions choose the next useful action without forcing every stage or artifact."],
       ["Tools", "ADT CLI adapters supply source, where-used, ATC, SQL access, and trace evidence as normalized JSON."],
-      ["Artifacts", "Case folders preserve the audit trail: source, intent, target design, diff, validation, and release notes."]
+      ["Artifacts", "Every case keeps a small execution record; governed cases add decisions, work orders, and trace rows as needed."]
     ],
-    notes: "Explain that the consultant works through artifacts and gates rather than ad hoc chat.",
+    notes: "Explain fast by default, governed by risk, and one grouped decision point when consultant input is needed.",
     sources: ["pack"],
     layout: "cards"
   },
   {
     kicker: "WORKFLOW",
-    title: "Seven stages from selected object to releasable evidence",
-    subtitle: "Use the same sequence in workshops, design reviews, and transport readiness reviews.",
-    notes: "Walk left to right. Stress that refactoring starts only after intent and target design are approved.",
+    title: "Seven available skills, one risk-sized flow",
+    subtitle: "The sequence remains consistent, but intent files, target slices, work orders, and trace matrices are created only when useful.",
+    notes: "Walk left to right and distinguish always-run activities from conditional review depth.",
     sources: ["pack"],
     layout: "workflow"
   },
@@ -114,16 +114,16 @@ const SLIDES = [
   },
   {
     kicker: "ARTIFACT GATES",
-    title: "Every handoff has a folder and a gate",
-    subtitle: "Do not move forward just because a conversation sounds plausible. Move forward when the required artifact exists.",
-    notes: "Use this as the operating discipline for project governance.",
+    title: "Keep five essentials; add depth only for risk",
+    subtitle: "Every case keeps scope, relevant source, change manifest, validation result, and release package. Other artifacts are conditional.",
+    notes: "Use this to prevent paperwork from becoming the operating model.",
     sources: ["pack"],
     layout: "artifacts"
   },
   {
     kicker: "EXAMPLE CASE",
     title: "SD-0142 shows the pattern",
-    subtitle: "The sample case separates a real approval-routing rule from obsolete ECC credit-management mechanics.",
+    subtitle: "The sample case separates a real approval-routing rule, uses a target slice because the S/4 boundary is uncertain, and generates the complete change.",
     notes: "Use the sample artifacts to demonstrate the workbench right pane and canvas.",
     sources: ["sample"],
     layout: "case"
@@ -147,12 +147,12 @@ const SLIDES = [
   {
     kicker: "GET STARTED",
     title: "How to use the pack in a migration workshop",
-    subtitle: "Start with one object, wire the ADT tool layer, and walk the artifacts with the business owner.",
+    subtitle: "Start with one case, let routing choose fast or governed, generate the complete change, and review only the material decisions with the business owner.",
     cards: [
       ["1. Seed the case", "Choose an object from ATC or custom-code inventory and run discovery."],
-      ["2. Review evidence", "Use source, where-used, SQL, trace, and ATC artifacts to separate intent."],
-      ["3. Decide target", "Approve standard-plus-thin-rule, configuration, or side-by-side design."],
-      ["4. Release only with proof", "Require validation results, risk register, rollback plan, and sign-off."]
+      ["2. Route by risk", "Keep understood changes fast; escalate critical, coupled, cross-stack, data, or weak-evidence cases."],
+      ["3. Generate completely", "Produce code, configuration, tests, and deployment changes; use a target spike or work orders only when needed."],
+      ["4. Validate and release", "Always keep observed results and a release package; add trace matrix, rollback, and DuckDB reporting for governed work."]
     ],
     notes: "Close with next practical steps for a pilot migration case.",
     sources: ["pack"],
@@ -558,9 +558,9 @@ async function slideCover(presentation) {
     face: BODY_FACE,
     role: "cover subtitle",
   });
-  addShape(slide, "roundRect", 86, 456, 390, 92, PAPER_96, INK, 1.2, { slideNo, role: "cover moment panel" });
-  addText(slide, slideNo, data.moment || "Replace with core idea", 112, 474, 336, 58, {
-    size: 23,
+  addShape(slide, "roundRect", 86, 444, 390, 118, PAPER_96, INK, 1.2, { slideNo, role: "cover moment panel" });
+  addText(slide, slideNo, data.moment || "Replace with core idea", 112, 458, 336, 88, {
+    size: 21,
     color: INK,
     bold: true,
     face: TITLE_FACE,
@@ -774,8 +774,8 @@ async function slideArtifacts(presentation, idx) {
   addShape(slide, "rect", 0, 0, W, H, "#FFFFFFDC", TRANSPARENT, 0, { slideNo: idx, role: "artifact overlay" });
   addHeader(slide, idx, data.kicker, idx, SLIDES.length);
   addTitleBlock(slide, idx, data.title, data.subtitle, 64, 86, 820);
-  const folders = ["01-case", "02-code", "03-intent", "04-target", "05-refactor", "06-validation", "07-release"];
-  const gates = ["case-summary", "dependency graph", "intent-map", "target-design", "semantic diff", "validation-results", "release package"];
+  const folders = ["01-case", "02-source", "[03-intent]", "[04-target]", "05-change", "06-validation", "07-release"];
+  const gates = ["scope + mode", "relevant baseline", "when non-obvious", "when uncertain", "change manifest", "observed results", "package + portfolio"];
   folders.forEach((folder, i) => {
     const x = 64 + i * 164;
     addShape(slide, "roundRect", x, 336, 142, 144, WHITE, "#D0D5DD", 1.1, { slideNo: idx, role: `artifact folder ${folder}` });
@@ -794,14 +794,14 @@ async function slideArtifacts(presentation, idx) {
       face: BODY_FACE,
       role: `gate ${gates[i]}`,
     });
-    addText(slide, idx, i < 5 ? "Required before next stage" : "Required before release", x + 12, 444, 116, 24, {
+    addText(slide, idx, [2, 3].includes(i) ? "Conditional artifact" : "Minimum case record", x + 12, 444, 116, 24, {
       size: 9,
       color: MUTED,
       face: BODY_FACE,
       role: "gate note",
     });
   });
-  addText(slide, idx, "Rule: chat can explain a decision, but artifacts prove it.", 286, 536, 700, 30, {
+  addText(slide, idx, "Minimum trace: intent or invariant → change → validation → release.", 226, 536, 820, 30, {
     size: 21,
     color: INK,
     bold: true,
@@ -908,7 +908,7 @@ async function slideRelease(presentation, idx) {
     ["ATC", "Target readiness checks", "0 P1"]
   ];
   addShape(slide, "roundRect", 82, 314, 720, 258, WHITE, "#D0D5DD", 1.2, { slideNo: idx, role: "validation table panel" });
-  addText(slide, idx, "Validation evidence", 110, 338, 280, 24, {
+  addText(slide, idx, "Observed validation results", 110, 338, 280, 24, {
     size: 17,
     color: INK,
     bold: true,
@@ -936,7 +936,7 @@ async function slideRelease(presentation, idx) {
     face: BODY_FACE,
     role: "release blocker body",
   });
-  addText(slide, idx, "Required: validation-results.json, risk-register.md, rollback-plan.md", 878, 506, 232, 28, {
+  addText(slide, idx, "Always: results + release package. Add risk and rollback for governed work.", 878, 500, 232, 40, {
     size: 10,
     color: MUTED,
     face: MONO_FACE,

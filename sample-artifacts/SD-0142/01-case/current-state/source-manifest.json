@@ -1,0 +1,24 @@
+{
+  "caseId": "CASE-SD-0142",
+  "sourceSystem": "ECC_DEV",
+  "snapshotId": "ECC_DEV-2026-08-19T10:00:00Z",
+  "immutable": true,
+  "objects": [
+    {
+      "objectId": "OBJ-ZSD-CREDIT-RELEASE",
+      "name": "ZSD_CREDIT_RELEASE",
+      "type": "PROG",
+      "path": "02-code-intelligence/source.abap",
+      "revision": "active-system-version"
+    },
+    {
+      "objectId": "OBJ-MV45AFZZ",
+      "name": "MV45AFZZ",
+      "type": "CLASSIC-EXIT",
+      "path": "02-code-intelligence/dependency-graph.json",
+      "revision": "active-system-version"
+    }
+  ],
+  "toolEvidence": ["A-0202", "A-0203", "A-0204"],
+  "notes": "Source explains current implementation. Business intent is established separately in the intent layer."
+}

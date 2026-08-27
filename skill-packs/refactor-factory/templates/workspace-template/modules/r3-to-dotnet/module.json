@@ -1,0 +1,34 @@
+{
+  "moduleId": "MOD-R3-DOTNET",
+  "name": "R/3 to .NET",
+  "version": "1.0",
+  "workspaceTemplate": "workspace-template",
+  "sourceProfile": "abap-r3-ecc",
+  "targetProfile": "dotnet",
+  "mappingProfile": "abap-to-dotnet",
+  "modePolicy": "route-per-case",
+  "scope": "ABAP business capabilities and dependent interfaces migrated to .NET",
+  "owners": {
+    "business": "TBD",
+    "source": "TBD",
+    "target": "TBD",
+    "quality": "TBD"
+  },
+  "policies": [
+    "preserve-business-contracts-before-replatforming",
+    "make-data-transaction-and-authorization-mapping-explicit",
+    "define-api-and-event-compatibility",
+    "validate-source-target-scenarios-and-operational-behavior",
+    "release-with-reproducible-build-and-rollback-plan"
+  ],
+  "defaultSkills": [
+    "refactor-case-routing",
+    "source-discovery",
+    "intent-modeling",
+    "target-blueprint",
+    "target-slice",
+    "complete-change-generation",
+    "change-validation",
+    "release-trace"
+  ]
+}

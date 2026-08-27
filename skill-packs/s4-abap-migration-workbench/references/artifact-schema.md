@@ -76,3 +76,32 @@ Use these lightweight schemas so each stage can hand off evidence to the next st
   ]
 }
 ```
+
+## traceability-matrix.json
+
+The release package should carry one row per approved business requirement. Each row links the requirement to its source finding, target decision, generated change, validation scenario/result, release status, confidence, and evidence IDs.
+
+```json
+{
+  "caseId": "SD-0142",
+  "quality": {
+    "status": "blocked",
+    "passedValidations": 5,
+    "failedValidations": 1,
+    "lowestTraceConfidence": 35
+  },
+  "rows": [
+    {
+      "traceId": "TR-005",
+      "requirementId": "CFG-05",
+      "targetDecisionId": "TD-03",
+      "changeId": "RC-03",
+      "validationResultId": "VR-05",
+      "validationResult": "fail",
+      "traceStatus": "blocked",
+      "confidence": 35,
+      "evidenceIds": ["E-008", "E-009", "E-010"]
+    }
+  ]
+}
+```

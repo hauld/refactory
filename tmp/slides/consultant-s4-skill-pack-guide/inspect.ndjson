@@ -1,22 +1,22 @@
 {"kind":"deck","id":"consultant-s4-skill-pack-guide","slideCount":10,"slideSize":{"width":1280,"height":720}}
-{"kind":"slide","slide":1,"id":"sjucdp"}
-{"kind":"slide","slide":2,"id":"76ygt0"}
-{"kind":"slide","slide":3,"id":"9gjn5o"}
-{"kind":"slide","slide":4,"id":"bo8ksz"}
-{"kind":"slide","slide":5,"id":"6mku2q"}
-{"kind":"slide","slide":6,"id":"i9lfai"}
-{"kind":"slide","slide":7,"id":"ke6cr9"}
-{"kind":"slide","slide":8,"id":"7sbfvd"}
-{"kind":"slide","slide":9,"id":"wukq0z"}
-{"kind":"slide","slide":10,"id":"7ypgm3"}
+{"kind":"slide","slide":1,"id":"dogfl7"}
+{"kind":"slide","slide":2,"id":"0v3220"}
+{"kind":"slide","slide":3,"id":"1aq8ml"}
+{"kind":"slide","slide":4,"id":"by25i4"}
+{"kind":"slide","slide":5,"id":"ndnh5d"}
+{"kind":"slide","slide":6,"id":"66v1gk"}
+{"kind":"slide","slide":7,"id":"jso729"}
+{"kind":"slide","slide":8,"id":"jrukse"}
+{"kind":"slide","slide":9,"id":"f7rqkc"}
+{"kind":"slide","slide":10,"id":"4z6a0y"}
 {"kind":"image","slide":1,"id":"2","role":"fallback art plate","path":"fallback-data-url","bbox":[0,0,1280,720]}
 {"kind":"shape","slide":1,"id":"3","role":"cover contrast overlay","shapeType":"rect","bbox":[0,0,1280,720]}
 {"kind":"shape","slide":1,"id":"4","role":"cover accent rule","shapeType":"rect","bbox":[64,86,7,455]}
 {"kind":"textbox","slide":1,"id":"5","role":"kicker","text":"CONSULTANT GUIDE","textPreview":"CONSULTANT GUIDE","textChars":16,"textLines":1,"bbox":[86,88,520,26]}
 {"kind":"textbox","slide":1,"id":"6","role":"cover title","text":"Using the S/4 ABAP Migration Skill Pack","textPreview":"Using the S/4 ABAP Migration Skill Pack","textChars":39,"textLines":1,"bbox":[82,130,785,184]}
-{"kind":"textbox","slide":1,"id":"7","role":"cover subtitle","text":"A practical guide for steering evidence-led custom-code migration from ECC or R/3 to clean-core S/4HANA.","textPreview":"A practical guide for steering evidence-led custom-code migration from ECC or R/3 to clean-core S/4HANA.","textChars":104,"textLines":1,"bbox":[86,326,610,86]}
-{"kind":"shape","slide":1,"id":"8","role":"cover moment panel","shapeType":"roundRect","bbox":[86,456,390,92]}
-{"kind":"textbox","slide":1,"id":"9","role":"cover moment","text":"Consultants approve intent.\nSkills produce evidence.","textPreview":"Consultants approve intent. | Skills produce evidence.","textChars":52,"textLines":2,"bbox":[112,474,336,58]}
+{"kind":"textbox","slide":1,"id":"7","role":"cover subtitle","text":"A practical guide for steering business-safe custom-code modernization from ECC or R/3 to clean-core S/4HANA.","textPreview":"A practical guide for steering business-safe custom-code modernization from ECC or R/3 to clean-core S/4HANA.","textChars":109,"textLines":1,"bbox":[86,326,610,86]}
+{"kind":"shape","slide":1,"id":"8","role":"cover moment panel","shapeType":"roundRect","bbox":[86,444,390,118]}
+{"kind":"textbox","slide":1,"id":"9","role":"cover moment","text":"Preserve intent.\nGenerate the change.\nValidate the result.","textPreview":"Preserve intent. | Generate the change. | Validate the result.","textChars":58,"textLines":3,"bbox":[112,458,336,88]}
 {"kind":"textbox","slide":1,"id":"10","role":"caption","text":"S/4 ABAP migration workbench guide","textPreview":"S/4 ABAP migration workbench guide","textChars":34,"textLines":1,"bbox":[64,674,360,22]}
 {"kind":"image","slide":2,"id":"2","role":"fallback art plate","path":"fallback-data-url","bbox":[0,0,1280,720]}
 {"kind":"shape","slide":2,"id":"3","role":"content contrast overlay","shapeType":"rect","bbox":[0,0,1280,720]}
@@ -24,8 +24,8 @@
 {"kind":"textbox","slide":2,"id":"5","role":"header","text":"02 / 10","textPreview":"02 / 10","textChars":7,"textLines":1,"bbox":[1114,34,104,24]}
 {"kind":"shape","slide":2,"id":"6","role":"header rule","shapeType":"rect","bbox":[64,64,1152,2]}
 {"kind":"shape","slide":2,"id":"7","role":"header marker","shapeType":"ellipse","bbox":[57,57,16,16]}
-{"kind":"textbox","slide":2,"id":"8","role":"title","text":"The pack turns migration work into evidence handoffs","textPreview":"The pack turns migration work into evidence handoffs","textChars":52,"textLines":1,"bbox":[64,86,760,142]}
-{"kind":"textbox","slide":2,"id":"9","role":"subtitle","text":"Each stage has a narrow skill, a tool-backed evidence source, and explicit artifacts for the next decision.","textPreview":"Each stage has a narrow skill, a tool-backed evidence source, and explicit artifacts for the next decision.","textChars":107,"textLines":1,"bbox":[66,234,720,70]}
+{"kind":"textbox","slide":2,"id":"8","role":"title","text":"One request runs the lightest safe migration path","textPreview":"One request runs the lightest safe migration path","textChars":49,"textLines":1,"bbox":[64,86,760,142]}
+{"kind":"textbox","slide":2,"id":"9","role":"subtitle","text":"Skills continue end to end and ask only when an answer could change business behavior, architecture, destructive scope, or release safety.","textPreview":"Skills continue end to end and ask only when an answer could change business behavior, architecture, destructive scope, or release safety.","textChars":138,"textLines":1,"bbox":[66,234,720,70]}
 {"kind":"shape","slide":2,"id":"10","role":"card panel: Skills","shapeType":"roundRect","bbox":[84,392,355.3333333333333,216]}
 {"kind":"shape","slide":2,"id":"11","role":"card accent: Skills","shapeType":"rect","bbox":[84,392,8,216]}
 {"kind":"shape","slide":2,"id":"12","role":"icon badge","shapeType":"ellipse","bbox":[106,416,54,54]}
@@ -33,7 +33,7 @@
 {"kind":"shape","slide":2,"id":"14","role":"icon glyph","shapeType":"rect","bbox":[131,437,6,20]}
 {"kind":"shape","slide":2,"id":"15","role":"icon glyph","shapeType":"rect","bbox":[140,430,6,27]}
 {"kind":"textbox","slide":2,"id":"16","role":"card label","text":"Skills","textPreview":"Skills","textChars":6,"textLines":1,"bbox":[172,414,247.33333333333331,28]}
-{"kind":"textbox","slide":2,"id":"17","role":"card body: Skills","text":"Stage-specific instructions\nguide what to inspect, what\nto decide, and what\nartifacts to produce.","textPreview":"Stage-specific instructions | guide what to inspect, what | to decide, and what | artifacts to produce.","textChars":97,"textLines":4,"bbox":[108,478,307.3333333333333,108]}
+{"kind":"textbox","slide":2,"id":"17","role":"card body: Skills","text":"Focused instructions choose\nthe next useful action\nwithout forcing every stage\nor artifact.","textPreview":"Focused instructions choose | the next useful action | without forcing every stage | or artifact.","textChars":91,"textLines":4,"bbox":[108,478,307.3333333333333,108]}
 {"kind":"shape","slide":2,"id":"18","role":"card panel: Tools","shapeType":"roundRect","bbox":[463.3333333333333,392,355.3333333333333,216]}
 {"kind":"shape","slide":2,"id":"19","role":"card accent: Tools","shapeType":"rect","bbox":[463.3333333333333,392,8,216]}
 {"kind":"shape","slide":2,"id":"20","role":"icon badge","shapeType":"ellipse","bbox":[485.3333333333333,416,54,54]}
@@ -49,7 +49,7 @@
 {"kind":"shape","slide":2,"id":"30","role":"icon glyph","shapeType":"roundRect","bbox":[882.6666666666666,440,26,13]}
 {"kind":"shape","slide":2,"id":"31","role":"icon glyph","shapeType":"roundRect","bbox":[887.6666666666666,449,20,10]}
 {"kind":"textbox","slide":2,"id":"32","role":"card label","text":"Artifacts","textPreview":"Artifacts","textChars":9,"textLines":1,"bbox":[930.6666666666666,414,247.33333333333331,28]}
-{"kind":"textbox","slide":2,"id":"33","role":"card body: Artifacts","text":"Case folders preserve the\naudit trail: source, intent,\ntarget design, diff,\nvalidation, and release\nnotes.","textPreview":"Case folders preserve the | audit trail: source, intent, | target design, diff, | validation, and release | notes.","textChars":106,"textLines":5,"bbox":[866.6666666666666,478,307.3333333333333,108]}
+{"kind":"textbox","slide":2,"id":"33","role":"card body: Artifacts","text":"Every case keeps a small\nexecution record; governed\ncases add decisions, work\norders, and trace rows as\nneeded.","textPreview":"Every case keeps a small | execution record; governed | cases add decisions, work | orders, and trace rows as | needed.","textChars":111,"textLines":5,"bbox":[866.6666666666666,478,307.3333333333333,108]}
 {"kind":"textbox","slide":2,"id":"34","role":"caption","text":"S/4 ABAP migration workbench guide","textPreview":"S/4 ABAP migration workbench guide","textChars":34,"textLines":1,"bbox":[64,674,360,22]}
 {"kind":"image","slide":3,"id":"2","role":"fallback art plate","path":"fallback-data-url","bbox":[0,0,1280,720]}
 {"kind":"shape","slide":3,"id":"3","role":"workflow contrast overlay","shapeType":"rect","bbox":[0,0,1280,720]}
@@ -57,8 +57,8 @@
 {"kind":"textbox","slide":3,"id":"5","role":"header","text":"03 / 10","textPreview":"03 / 10","textChars":7,"textLines":1,"bbox":[1114,34,104,24]}
 {"kind":"shape","slide":3,"id":"6","role":"header rule","shapeType":"rect","bbox":[64,64,1152,2]}
 {"kind":"shape","slide":3,"id":"7","role":"header marker","shapeType":"ellipse","bbox":[57,57,16,16]}
-{"kind":"textbox","slide":3,"id":"8","role":"title","text":"Seven stages from selected object to releasable evidence","textPreview":"Seven stages from selected object to releasable evidence","textChars":56,"textLines":1,"bbox":[64,86,790,142]}
-{"kind":"textbox","slide":3,"id":"9","role":"subtitle","text":"Use the same sequence in workshops, design reviews, and transport readiness reviews.","textPreview":"Use the same sequence in workshops, design reviews, and transport readiness reviews.","textChars":84,"textLines":1,"bbox":[66,234,720,70]}
+{"kind":"textbox","slide":3,"id":"8","role":"title","text":"Seven available skills, one risk-sized flow","textPreview":"Seven available skills, one risk-sized flow","textChars":43,"textLines":1,"bbox":[64,86,790,142]}
+{"kind":"textbox","slide":3,"id":"9","role":"subtitle","text":"The sequence remains consistent, but intent files, target slices, work orders, and trace matrices are created only when useful.","textPreview":"The sequence remains consistent, but intent files, target slices, work orders, and trace matrices are created only when useful.","textChars":127,"textLines":1,"bbox":[66,234,720,70]}
 {"kind":"shape","slide":3,"id":"10","role":"stage 1","shapeType":"roundRect","bbox":[64,304,260,122]}
 {"kind":"shape","slide":3,"id":"11","role":"stage number 1","shapeType":"ellipse","bbox":[76,316,30,30]}
 {"kind":"textbox","slide":3,"id":"12","role":"stage number text 1","text":"1","textPreview":"1","textChars":1,"textLines":1,"bbox":[76,322,30,16]}
@@ -90,9 +90,9 @@
 {"kind":"shape","slide":3,"id":"38","role":"stage 5","shapeType":"roundRect","bbox":[64,458,352,122]}
 {"kind":"shape","slide":3,"id":"39","role":"stage number 5","shapeType":"ellipse","bbox":[76,470,30,30]}
 {"kind":"textbox","slide":3,"id":"40","role":"stage number text 5","text":"5","textPreview":"5","textChars":1,"textLines":1,"bbox":[76,476,30,16]}
-{"kind":"textbox","slide":3,"id":"41","role":"stage label 5","text":"Refactor","textPreview":"Refactor","textChars":8,"textLines":1,"bbox":[116,468,288,24]}
+{"kind":"textbox","slide":3,"id":"41","role":"stage label 5","text":"Generate change","textPreview":"Generate change","textChars":15,"textLines":1,"bbox":[116,468,288,24]}
 {"kind":"textbox","slide":3,"id":"42","role":"stage skill 5","text":"abap-refactor-generation","textPreview":"abap-refactor-generation","textChars":24,"textLines":1,"bbox":[116,496,288,22]}
-{"kind":"textbox","slide":3,"id":"43","role":"stage artifact 5","text":"Skeleton, semantic diff, config","textPreview":"Skeleton, semantic diff, config","textChars":31,"textLines":1,"bbox":[82,526,318,36]}
+{"kind":"textbox","slide":3,"id":"43","role":"stage artifact 5","text":"Complete change; optional spike","textPreview":"Complete change; optional spike","textChars":31,"textLines":1,"bbox":[82,526,318,36]}
 {"kind":"textbox","slide":3,"id":"44","role":"stage connector","text":">","textPreview":">","textChars":1,"textLines":1,"bbox":[426,512,24,24]}
 {"kind":"shape","slide":3,"id":"45","role":"stage 6","shapeType":"roundRect","bbox":[360,458,352,122]}
 {"kind":"shape","slide":3,"id":"46","role":"stage number 6","shapeType":"ellipse","bbox":[372,470,30,30]}
@@ -104,9 +104,9 @@
 {"kind":"shape","slide":3,"id":"52","role":"stage 7","shapeType":"roundRect","bbox":[656,458,352,122]}
 {"kind":"shape","slide":3,"id":"53","role":"stage number 7","shapeType":"ellipse","bbox":[668,470,30,30]}
 {"kind":"textbox","slide":3,"id":"54","role":"stage number text 7","text":"7","textPreview":"7","textChars":1,"textLines":1,"bbox":[668,476,30,16]}
-{"kind":"textbox","slide":3,"id":"55","role":"stage label 7","text":"Ship evidence","textPreview":"Ship evidence","textChars":13,"textLines":1,"bbox":[708,468,288,24]}
+{"kind":"textbox","slide":3,"id":"55","role":"stage label 7","text":"Release","textPreview":"Release","textChars":7,"textLines":1,"bbox":[708,468,288,24]}
 {"kind":"textbox","slide":3,"id":"56","role":"stage skill 7","text":"migration-release-evidence","textPreview":"migration-release-evidence","textChars":26,"textLines":1,"bbox":[708,496,288,22]}
-{"kind":"textbox","slide":3,"id":"57","role":"stage artifact 7","text":"Transport, risk, rollback","textPreview":"Transport, risk, rollback","textChars":25,"textLines":1,"bbox":[674,526,318,36]}
+{"kind":"textbox","slide":3,"id":"57","role":"stage artifact 7","text":"Release package; portfolio view","textPreview":"Release package; portfolio view","textChars":31,"textLines":1,"bbox":[674,526,318,36]}
 {"kind":"textbox","slide":3,"id":"58","role":"caption","text":"S/4 ABAP migration workbench guide","textPreview":"S/4 ABAP migration workbench guide","textChars":34,"textLines":1,"bbox":[64,674,360,22]}
 {"kind":"image","slide":4,"id":"2","role":"fallback art plate","path":"fallback-data-url","bbox":[0,0,1280,720]}
 {"kind":"shape","slide":4,"id":"3","role":"responsibility overlay","shapeType":"rect","bbox":[0,0,1280,720]}
@@ -199,44 +199,44 @@
 {"kind":"textbox","slide":6,"id":"5","role":"header","text":"06 / 10","textPreview":"06 / 10","textChars":7,"textLines":1,"bbox":[1114,34,104,24]}
 {"kind":"shape","slide":6,"id":"6","role":"header rule","shapeType":"rect","bbox":[64,64,1152,2]}
 {"kind":"shape","slide":6,"id":"7","role":"header marker","shapeType":"ellipse","bbox":[57,57,16,16]}
-{"kind":"textbox","slide":6,"id":"8","role":"title","text":"Every handoff has a folder and a gate","textPreview":"Every handoff has a folder and a gate","textChars":37,"textLines":1,"bbox":[64,86,820,142]}
-{"kind":"textbox","slide":6,"id":"9","role":"subtitle","text":"Do not move forward just because a conversation sounds plausible. Move forward when the required artifact exists.","textPreview":"Do not move forward just because a conversation sounds plausible. Move forward when the required artifact exists.","textChars":113,"textLines":1,"bbox":[66,234,720,70]}
+{"kind":"textbox","slide":6,"id":"8","role":"title","text":"Keep five essentials; add depth only for risk","textPreview":"Keep five essentials; add depth only for risk","textChars":45,"textLines":1,"bbox":[64,86,820,142]}
+{"kind":"textbox","slide":6,"id":"9","role":"subtitle","text":"Every case keeps scope, relevant source, change manifest, validation result, and release package. Other artifacts are conditional.","textPreview":"Every case keeps scope, relevant source, change manifest, validation result, and release package. Other artifacts are conditional.","textChars":130,"textLines":1,"bbox":[66,234,720,70]}
 {"kind":"shape","slide":6,"id":"10","role":"artifact folder 01-case","shapeType":"roundRect","bbox":[64,336,142,144]}
 {"kind":"shape","slide":6,"id":"11","role":"folder accent","shapeType":"rect","bbox":[64,336,142,10]}
 {"kind":"textbox","slide":6,"id":"12","role":"folder 01-case","text":"01-case","textPreview":"01-case","textChars":7,"textLines":1,"bbox":[76,358,118,18]}
-{"kind":"textbox","slide":6,"id":"13","role":"gate case-summary","text":"case-summary","textPreview":"case-summary","textChars":12,"textLines":1,"bbox":[76,394,118,42]}
-{"kind":"textbox","slide":6,"id":"14","role":"gate note","text":"Required before next stage","textPreview":"Required before next stage","textChars":26,"textLines":1,"bbox":[76,444,116,24]}
-{"kind":"shape","slide":6,"id":"15","role":"artifact folder 02-code","shapeType":"roundRect","bbox":[228,336,142,144]}
+{"kind":"textbox","slide":6,"id":"13","role":"gate scope + mode","text":"scope + mode","textPreview":"scope + mode","textChars":12,"textLines":1,"bbox":[76,394,118,42]}
+{"kind":"textbox","slide":6,"id":"14","role":"gate note","text":"Minimum case record","textPreview":"Minimum case record","textChars":19,"textLines":1,"bbox":[76,444,116,24]}
+{"kind":"shape","slide":6,"id":"15","role":"artifact folder 02-source","shapeType":"roundRect","bbox":[228,336,142,144]}
 {"kind":"shape","slide":6,"id":"16","role":"folder accent","shapeType":"rect","bbox":[228,336,142,10]}
-{"kind":"textbox","slide":6,"id":"17","role":"folder 02-code","text":"02-code","textPreview":"02-code","textChars":7,"textLines":1,"bbox":[240,358,118,18]}
-{"kind":"textbox","slide":6,"id":"18","role":"gate dependency graph","text":"dependency graph","textPreview":"dependency graph","textChars":16,"textLines":1,"bbox":[240,394,118,42]}
-{"kind":"textbox","slide":6,"id":"19","role":"gate note","text":"Required before next stage","textPreview":"Required before next stage","textChars":26,"textLines":1,"bbox":[240,444,116,24]}
-{"kind":"shape","slide":6,"id":"20","role":"artifact folder 03-intent","shapeType":"roundRect","bbox":[392,336,142,144]}
+{"kind":"textbox","slide":6,"id":"17","role":"folder 02-source","text":"02-source","textPreview":"02-source","textChars":9,"textLines":1,"bbox":[240,358,118,18]}
+{"kind":"textbox","slide":6,"id":"18","role":"gate relevant baseline","text":"relevant baseline","textPreview":"relevant baseline","textChars":17,"textLines":1,"bbox":[240,394,118,42]}
+{"kind":"textbox","slide":6,"id":"19","role":"gate note","text":"Minimum case record","textPreview":"Minimum case record","textChars":19,"textLines":1,"bbox":[240,444,116,24]}
+{"kind":"shape","slide":6,"id":"20","role":"artifact folder [03-intent]","shapeType":"roundRect","bbox":[392,336,142,144]}
 {"kind":"shape","slide":6,"id":"21","role":"folder accent","shapeType":"rect","bbox":[392,336,142,10]}
-{"kind":"textbox","slide":6,"id":"22","role":"folder 03-intent","text":"03-intent","textPreview":"03-intent","textChars":9,"textLines":1,"bbox":[404,358,118,18]}
-{"kind":"textbox","slide":6,"id":"23","role":"gate intent-map","text":"intent-map","textPreview":"intent-map","textChars":10,"textLines":1,"bbox":[404,394,118,42]}
-{"kind":"textbox","slide":6,"id":"24","role":"gate note","text":"Required before next stage","textPreview":"Required before next stage","textChars":26,"textLines":1,"bbox":[404,444,116,24]}
-{"kind":"shape","slide":6,"id":"25","role":"artifact folder 04-target","shapeType":"roundRect","bbox":[556,336,142,144]}
+{"kind":"textbox","slide":6,"id":"22","role":"folder [03-intent]","text":"[03-intent]","textPreview":"[03-intent]","textChars":11,"textLines":1,"bbox":[404,358,118,18]}
+{"kind":"textbox","slide":6,"id":"23","role":"gate when non-obvious","text":"when non-obvious","textPreview":"when non-obvious","textChars":16,"textLines":1,"bbox":[404,394,118,42]}
+{"kind":"textbox","slide":6,"id":"24","role":"gate note","text":"Conditional artifact","textPreview":"Conditional artifact","textChars":20,"textLines":1,"bbox":[404,444,116,24]}
+{"kind":"shape","slide":6,"id":"25","role":"artifact folder [04-target]","shapeType":"roundRect","bbox":[556,336,142,144]}
 {"kind":"shape","slide":6,"id":"26","role":"folder accent","shapeType":"rect","bbox":[556,336,142,10]}
-{"kind":"textbox","slide":6,"id":"27","role":"folder 04-target","text":"04-target","textPreview":"04-target","textChars":9,"textLines":1,"bbox":[568,358,118,18]}
-{"kind":"textbox","slide":6,"id":"28","role":"gate target-design","text":"target-design","textPreview":"target-design","textChars":13,"textLines":1,"bbox":[568,394,118,42]}
-{"kind":"textbox","slide":6,"id":"29","role":"gate note","text":"Required before next stage","textPreview":"Required before next stage","textChars":26,"textLines":1,"bbox":[568,444,116,24]}
-{"kind":"shape","slide":6,"id":"30","role":"artifact folder 05-refactor","shapeType":"roundRect","bbox":[720,336,142,144]}
+{"kind":"textbox","slide":6,"id":"27","role":"folder [04-target]","text":"[04-target]","textPreview":"[04-target]","textChars":11,"textLines":1,"bbox":[568,358,118,18]}
+{"kind":"textbox","slide":6,"id":"28","role":"gate when uncertain","text":"when uncertain","textPreview":"when uncertain","textChars":14,"textLines":1,"bbox":[568,394,118,42]}
+{"kind":"textbox","slide":6,"id":"29","role":"gate note","text":"Conditional artifact","textPreview":"Conditional artifact","textChars":20,"textLines":1,"bbox":[568,444,116,24]}
+{"kind":"shape","slide":6,"id":"30","role":"artifact folder 05-change","shapeType":"roundRect","bbox":[720,336,142,144]}
 {"kind":"shape","slide":6,"id":"31","role":"folder accent","shapeType":"rect","bbox":[720,336,142,10]}
-{"kind":"textbox","slide":6,"id":"32","role":"folder 05-refactor","text":"05-refactor","textPreview":"05-refactor","textChars":11,"textLines":1,"bbox":[732,358,118,18]}
-{"kind":"textbox","slide":6,"id":"33","role":"gate semantic diff","text":"semantic diff","textPreview":"semantic diff","textChars":13,"textLines":1,"bbox":[732,394,118,42]}
-{"kind":"textbox","slide":6,"id":"34","role":"gate note","text":"Required before next stage","textPreview":"Required before next stage","textChars":26,"textLines":1,"bbox":[732,444,116,24]}
+{"kind":"textbox","slide":6,"id":"32","role":"folder 05-change","text":"05-change","textPreview":"05-change","textChars":9,"textLines":1,"bbox":[732,358,118,18]}
+{"kind":"textbox","slide":6,"id":"33","role":"gate change manifest","text":"change manifest","textPreview":"change manifest","textChars":15,"textLines":1,"bbox":[732,394,118,42]}
+{"kind":"textbox","slide":6,"id":"34","role":"gate note","text":"Minimum case record","textPreview":"Minimum case record","textChars":19,"textLines":1,"bbox":[732,444,116,24]}
 {"kind":"shape","slide":6,"id":"35","role":"artifact folder 06-validation","shapeType":"roundRect","bbox":[884,336,142,144]}
 {"kind":"shape","slide":6,"id":"36","role":"folder accent","shapeType":"rect","bbox":[884,336,142,10]}
 {"kind":"textbox","slide":6,"id":"37","role":"folder 06-validation","text":"06-validation","textPreview":"06-validation","textChars":13,"textLines":1,"bbox":[896,358,118,18]}
-{"kind":"textbox","slide":6,"id":"38","role":"gate validation-results","text":"validation-results","textPreview":"validation-results","textChars":18,"textLines":1,"bbox":[896,394,118,42]}
-{"kind":"textbox","slide":6,"id":"39","role":"gate note","text":"Required before release","textPreview":"Required before release","textChars":23,"textLines":1,"bbox":[896,444,116,24]}
+{"kind":"textbox","slide":6,"id":"38","role":"gate observed results","text":"observed results","textPreview":"observed results","textChars":16,"textLines":1,"bbox":[896,394,118,42]}
+{"kind":"textbox","slide":6,"id":"39","role":"gate note","text":"Minimum case record","textPreview":"Minimum case record","textChars":19,"textLines":1,"bbox":[896,444,116,24]}
 {"kind":"shape","slide":6,"id":"40","role":"artifact folder 07-release","shapeType":"roundRect","bbox":[1048,336,142,144]}
 {"kind":"shape","slide":6,"id":"41","role":"folder accent","shapeType":"rect","bbox":[1048,336,142,10]}
 {"kind":"textbox","slide":6,"id":"42","role":"folder 07-release","text":"07-release","textPreview":"07-release","textChars":10,"textLines":1,"bbox":[1060,358,118,18]}
-{"kind":"textbox","slide":6,"id":"43","role":"gate release package","text":"release package","textPreview":"release package","textChars":15,"textLines":1,"bbox":[1060,394,118,42]}
-{"kind":"textbox","slide":6,"id":"44","role":"gate note","text":"Required before release","textPreview":"Required before release","textChars":23,"textLines":1,"bbox":[1060,444,116,24]}
-{"kind":"textbox","slide":6,"id":"45","role":"artifact rule","text":"Rule: chat can explain a decision, but artifacts prove it.","textPreview":"Rule: chat can explain a decision, but artifacts prove it.","textChars":58,"textLines":1,"bbox":[286,536,700,30]}
+{"kind":"textbox","slide":6,"id":"43","role":"gate package + portfolio","text":"package + portfolio","textPreview":"package + portfolio","textChars":19,"textLines":1,"bbox":[1060,394,118,42]}
+{"kind":"textbox","slide":6,"id":"44","role":"gate note","text":"Minimum case record","textPreview":"Minimum case record","textChars":19,"textLines":1,"bbox":[1060,444,116,24]}
+{"kind":"textbox","slide":6,"id":"45","role":"artifact rule","text":"Minimum trace: intent or invariant → change → validation → release.","textPreview":"Minimum trace: intent or invariant → change → validation → release.","textChars":67,"textLines":1,"bbox":[226,536,820,30]}
 {"kind":"textbox","slide":6,"id":"46","role":"caption","text":"S/4 ABAP migration workbench guide","textPreview":"S/4 ABAP migration workbench guide","textChars":34,"textLines":1,"bbox":[64,674,360,22]}
 {"kind":"image","slide":7,"id":"2","role":"fallback art plate","path":"fallback-data-url","bbox":[0,0,1280,720]}
 {"kind":"shape","slide":7,"id":"3","role":"case overlay","shapeType":"rect","bbox":[0,0,1280,720]}
@@ -245,7 +245,7 @@
 {"kind":"shape","slide":7,"id":"6","role":"header rule","shapeType":"rect","bbox":[64,64,1152,2]}
 {"kind":"shape","slide":7,"id":"7","role":"header marker","shapeType":"ellipse","bbox":[57,57,16,16]}
 {"kind":"textbox","slide":7,"id":"8","role":"title","text":"SD-0142 shows the pattern","textPreview":"SD-0142 shows the pattern","textChars":25,"textLines":1,"bbox":[64,86,760,142]}
-{"kind":"textbox","slide":7,"id":"9","role":"subtitle","text":"The sample case separates a real approval-routing rule from obsolete ECC credit-management mechanics.","textPreview":"The sample case separates a real approval-routing rule from obsolete ECC credit-management mechanics.","textChars":101,"textLines":1,"bbox":[66,234,720,70]}
+{"kind":"textbox","slide":7,"id":"9","role":"subtitle","text":"The sample case separates a real approval-routing rule, uses a target slice because the S/4 boundary is uncertain, and generates the complete change.","textPreview":"The sample case separates a real approval-routing rule, uses a target slice because the S/4 boundary is uncertain, and generates the complete change.","textChars":149,"textLines":1,"bbox":[66,234,720,70]}
 {"kind":"shape","slide":7,"id":"10","role":"metric panel: monthly executions","shapeType":"roundRect","bbox":[84,344,250,150]}
 {"kind":"shape","slide":7,"id":"11","role":"metric accent: monthly executions","shapeType":"rect","bbox":[84,344,250,7]}
 {"kind":"textbox","slide":7,"id":"12","role":"metric value","text":"18.7k","textPreview":"18.7k","textChars":5,"textLines":1,"bbox":[106,368,206,54]}
@@ -306,7 +306,7 @@
 {"kind":"textbox","slide":9,"id":"8","role":"title","text":"Validation decides whether the case can ship","textPreview":"Validation decides whether the case can ship","textChars":44,"textLines":1,"bbox":[64,86,830,142]}
 {"kind":"textbox","slide":9,"id":"9","role":"subtitle","text":"A release package is blocked until business rules are tested and unresolved gaps are explicit.","textPreview":"A release package is blocked until business rules are tested and unresolved gaps are explicit.","textChars":94,"textLines":1,"bbox":[66,234,720,70]}
 {"kind":"shape","slide":9,"id":"10","role":"validation table panel","shapeType":"roundRect","bbox":[82,314,720,258]}
-{"kind":"textbox","slide":9,"id":"11","role":"validation table title","text":"Validation evidence","textPreview":"Validation evidence","textChars":19,"textLines":1,"bbox":[110,338,280,24]}
+{"kind":"textbox","slide":9,"id":"11","role":"validation table title","text":"Observed validation results","textPreview":"Observed validation results","textChars":27,"textLines":1,"bbox":[110,338,280,24]}
 {"kind":"shape","slide":9,"id":"12","role":"validation row","shapeType":"rect","bbox":[110,377,648,28]}
 {"kind":"textbox","slide":9,"id":"13","role":"scenario id","text":"BR-01","textPreview":"BR-01","textChars":5,"textLines":1,"bbox":[122,382,70,15]}
 {"kind":"textbox","slide":9,"id":"14","role":"scenario name","text":"Order 100k, healthy credit","textPreview":"Order 100k, healthy credit","textChars":26,"textLines":1,"bbox":[204,382,380,15]}
@@ -330,7 +330,7 @@
 {"kind":"shape","slide":9,"id":"32","role":"release blocker panel","shapeType":"roundRect","bbox":[846,316,306,254]}
 {"kind":"textbox","slide":9,"id":"33","role":"release blocker title","text":"Release blocker","textPreview":"Release blocker","textChars":15,"textLines":1,"bbox":[878,348,220,24]}
 {"kind":"textbox","slide":9,"id":"34","role":"release blocker body","text":"CFG-05 must be resolved before transport. The release package stays blocked until Credit Control confirms or corrects sales org 2000 mapping.","textPreview":"CFG-05 must be resolved before transport. The release package stays blocked until Credit Control confirms or corrects sales org 2000 mapping.","textChars":141,"textLines":1,"bbox":[878,388,232,96]}
-{"kind":"textbox","slide":9,"id":"35","role":"release required files","text":"Required: validation-results.json, risk-register.md, rollback-plan.md","textPreview":"Required: validation-results.json, risk-register.md, rollback-plan.md","textChars":69,"textLines":1,"bbox":[878,506,232,28]}
+{"kind":"textbox","slide":9,"id":"35","role":"release required files","text":"Always: results + release package. Add risk and rollback for governed work.","textPreview":"Always: results + release package. Add risk and rollback for governed work.","textChars":75,"textLines":1,"bbox":[878,500,232,40]}
 {"kind":"textbox","slide":9,"id":"36","role":"caption","text":"S/4 ABAP migration workbench guide","textPreview":"S/4 ABAP migration workbench guide","textChars":34,"textLines":1,"bbox":[64,674,360,22]}
 {"kind":"image","slide":10,"id":"2","role":"fallback art plate","path":"fallback-data-url","bbox":[0,0,1280,720]}
 {"kind":"shape","slide":10,"id":"3","role":"start overlay","shapeType":"rect","bbox":[0,0,1280,720]}
@@ -339,25 +339,25 @@
 {"kind":"shape","slide":10,"id":"6","role":"header rule","shapeType":"rect","bbox":[64,64,1152,2]}
 {"kind":"shape","slide":10,"id":"7","role":"header marker","shapeType":"ellipse","bbox":[57,57,16,16]}
 {"kind":"textbox","slide":10,"id":"8","role":"title","text":"How to use the pack in a migration workshop","textPreview":"How to use the pack in a migration workshop","textChars":43,"textLines":1,"bbox":[64,86,840,142]}
-{"kind":"textbox","slide":10,"id":"9","role":"subtitle","text":"Start with one object, wire the ADT tool layer, and walk the artifacts with the business owner.","textPreview":"Start with one object, wire the ADT tool layer, and walk the artifacts with the business owner.","textChars":95,"textLines":1,"bbox":[66,234,720,70]}
+{"kind":"textbox","slide":10,"id":"9","role":"subtitle","text":"Start with one case, let routing choose fast or governed, generate the complete change, and review only the material decisions with the business owner.","textPreview":"Start with one case, let routing choose fast or governed, generate the complete change, and review only the material decisions with the business owner.","textChars":151,"textLines":1,"bbox":[66,234,720,70]}
 {"kind":"shape","slide":10,"id":"10","role":"start card 1. Seed the case","shapeType":"roundRect","bbox":[92,314,500,116]}
 {"kind":"shape","slide":10,"id":"11","role":"start number circle","shapeType":"ellipse","bbox":[114,342,50,50]}
 {"kind":"textbox","slide":10,"id":"12","role":"start number","text":"1","textPreview":"1","textChars":1,"textLines":1,"bbox":[114,354,50,24]}
 {"kind":"textbox","slide":10,"id":"13","role":"start label","text":"Seed the case","textPreview":"Seed the case","textChars":13,"textLines":1,"bbox":[184,336,360,24]}
 {"kind":"textbox","slide":10,"id":"14","role":"start body","text":"Choose an object from ATC or custom-code inventory and run discovery.","textPreview":"Choose an object from ATC or custom-code inventory and run discovery.","textChars":69,"textLines":1,"bbox":[184,372,360,36]}
-{"kind":"shape","slide":10,"id":"15","role":"start card 2. Review evidence","shapeType":"roundRect","bbox":[640,314,500,116]}
+{"kind":"shape","slide":10,"id":"15","role":"start card 2. Route by risk","shapeType":"roundRect","bbox":[640,314,500,116]}
 {"kind":"shape","slide":10,"id":"16","role":"start number circle","shapeType":"ellipse","bbox":[662,342,50,50]}
 {"kind":"textbox","slide":10,"id":"17","role":"start number","text":"2","textPreview":"2","textChars":1,"textLines":1,"bbox":[662,354,50,24]}
-{"kind":"textbox","slide":10,"id":"18","role":"start label","text":"Review evidence","textPreview":"Review evidence","textChars":15,"textLines":1,"bbox":[732,336,360,24]}
-{"kind":"textbox","slide":10,"id":"19","role":"start body","text":"Use source, where-used, SQL, trace, and ATC artifacts to separate intent.","textPreview":"Use source, where-used, SQL, trace, and ATC artifacts to separate intent.","textChars":73,"textLines":1,"bbox":[732,372,360,36]}
-{"kind":"shape","slide":10,"id":"20","role":"start card 3. Decide target","shapeType":"roundRect","bbox":[92,468,500,116]}
+{"kind":"textbox","slide":10,"id":"18","role":"start label","text":"Route by risk","textPreview":"Route by risk","textChars":13,"textLines":1,"bbox":[732,336,360,24]}
+{"kind":"textbox","slide":10,"id":"19","role":"start body","text":"Keep understood changes fast; escalate critical, coupled, cross-stack, data, or weak-evidence cases.","textPreview":"Keep understood changes fast; escalate critical, coupled, cross-stack, data, or weak-evidence cases.","textChars":100,"textLines":1,"bbox":[732,372,360,36]}
+{"kind":"shape","slide":10,"id":"20","role":"start card 3. Generate completely","shapeType":"roundRect","bbox":[92,468,500,116]}
 {"kind":"shape","slide":10,"id":"21","role":"start number circle","shapeType":"ellipse","bbox":[114,496,50,50]}
 {"kind":"textbox","slide":10,"id":"22","role":"start number","text":"3","textPreview":"3","textChars":1,"textLines":1,"bbox":[114,508,50,24]}
-{"kind":"textbox","slide":10,"id":"23","role":"start label","text":"Decide target","textPreview":"Decide target","textChars":13,"textLines":1,"bbox":[184,490,360,24]}
-{"kind":"textbox","slide":10,"id":"24","role":"start body","text":"Approve standard-plus-thin-rule, configuration, or side-by-side design.","textPreview":"Approve standard-plus-thin-rule, configuration, or side-by-side design.","textChars":71,"textLines":1,"bbox":[184,526,360,36]}
-{"kind":"shape","slide":10,"id":"25","role":"start card 4. Release only with proof","shapeType":"roundRect","bbox":[640,468,500,116]}
+{"kind":"textbox","slide":10,"id":"23","role":"start label","text":"Generate completely","textPreview":"Generate completely","textChars":19,"textLines":1,"bbox":[184,490,360,24]}
+{"kind":"textbox","slide":10,"id":"24","role":"start body","text":"Produce code, configuration, tests, and deployment changes; use a target spike or work orders only when needed.","textPreview":"Produce code, configuration, tests, and deployment changes; use a target spike or work orders only when needed.","textChars":111,"textLines":1,"bbox":[184,526,360,36]}
+{"kind":"shape","slide":10,"id":"25","role":"start card 4. Validate and release","shapeType":"roundRect","bbox":[640,468,500,116]}
 {"kind":"shape","slide":10,"id":"26","role":"start number circle","shapeType":"ellipse","bbox":[662,496,50,50]}
 {"kind":"textbox","slide":10,"id":"27","role":"start number","text":"4","textPreview":"4","textChars":1,"textLines":1,"bbox":[662,508,50,24]}
-{"kind":"textbox","slide":10,"id":"28","role":"start label","text":"Release only with proof","textPreview":"Release only with proof","textChars":23,"textLines":1,"bbox":[732,490,360,24]}
-{"kind":"textbox","slide":10,"id":"29","role":"start body","text":"Require validation results, risk register, rollback plan, and sign-off.","textPreview":"Require validation results, risk register, rollback plan, and sign-off.","textChars":71,"textLines":1,"bbox":[732,526,360,36]}
+{"kind":"textbox","slide":10,"id":"28","role":"start label","text":"Validate and release","textPreview":"Validate and release","textChars":20,"textLines":1,"bbox":[732,490,360,24]}
+{"kind":"textbox","slide":10,"id":"29","role":"start body","text":"Always keep observed results and a release package; add trace matrix, rollback, and DuckDB reporting for governed work.","textPreview":"Always keep observed results and a release package; add trace matrix, rollback, and DuckDB reporting for governed work.","textChars":119,"textLines":1,"bbox":[732,526,360,36]}
 {"kind":"textbox","slide":10,"id":"30","role":"caption","text":"S/4 ABAP migration workbench guide","textPreview":"S/4 ABAP migration workbench guide","textChars":34,"textLines":1,"bbox":[64,674,360,22]}

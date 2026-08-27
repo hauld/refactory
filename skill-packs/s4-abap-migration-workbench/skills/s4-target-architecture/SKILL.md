@@ -11,7 +11,7 @@ Use this skill after durable business intent has been separated from legacy mech
 
 ## Purpose
 
-Select the smallest clean-core S/4 target design that preserves approved business intent.
+Select the smallest clean-core S/4 target design that preserves approved business intent. This is the SAP equivalent of a technical blueprint: it should allocate behavior to standard capability, released extension, configuration, or side-by-side component.
 
 ## Inputs
 
@@ -39,3 +39,5 @@ Select the smallest clean-core S/4 target design that preserves approved busines
 - Prefer configuration over custom tables when configuration can own the variation.
 - Use side-by-side only when in-system extension is not clean-core compliant or the process crosses system boundaries.
 - Show rejected options and why they were rejected.
+- Assign stable `TD-` identifiers to target decisions and link each decision to the `BR-` rules and `OBJ-` objects it affects.
+- Record release or edition assumptions when API or extension availability depends on the S/4 target.

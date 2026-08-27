@@ -11,7 +11,7 @@ Use this skill after a refactor proposal or patch exists.
 
 ## Purpose
 
-Validate that the S/4 target preserves approved business intent while removing obsolete implementation details.
+Validate that the S/4 target preserves approved business intent while removing obsolete implementation details. Report both expected and observed behavior so the result is useful to reviewers and release gates.
 
 ## Inputs
 
@@ -40,3 +40,7 @@ Validate that the S/4 target preserves approved business intent while removing o
 - Deleted implementation details should not be tested as requirements unless a business rule depends on them.
 - Failures must identify whether the issue is code, configuration, data setup, or missing evidence.
 - Do not mark the case releasable while P1 ATC findings or unreviewed regression gaps remain.
+- Assign stable `VAL-` identifiers to scenarios and `VR-` identifiers to observed results.
+- Link every scenario to one or more `BR-` or `AC-` identifiers and every result to the evidence artifact that proves the observation.
+- Classify failures as code, configuration, data/setup, environment, or missing evidence. A passing test does not close an unrelated evidence gap.
+- For modules, validate object-level changes first and then run end-to-end scenarios across the module boundary.

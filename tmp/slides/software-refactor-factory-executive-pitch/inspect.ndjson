@@ -1,21 +1,21 @@
 {"kind":"deck","id":"software-refactor-factory-executive-pitch","slideCount":9,"slideSize":{"width":1280,"height":720}}
-{"kind":"slide","slide":1,"id":"yk5zoi"}
-{"kind":"slide","slide":2,"id":"48l1vi"}
-{"kind":"slide","slide":3,"id":"n1flmk"}
-{"kind":"slide","slide":4,"id":"mipv6y"}
-{"kind":"slide","slide":5,"id":"p3jwzn"}
-{"kind":"slide","slide":6,"id":"utdfaa"}
-{"kind":"slide","slide":7,"id":"c3blse"}
-{"kind":"slide","slide":8,"id":"4b6i8l"}
-{"kind":"slide","slide":9,"id":"mkywj9"}
+{"kind":"slide","slide":1,"id":"yilxta"}
+{"kind":"slide","slide":2,"id":"kcj2b9"}
+{"kind":"slide","slide":3,"id":"26nfo9"}
+{"kind":"slide","slide":4,"id":"bwzw1i"}
+{"kind":"slide","slide":5,"id":"0ffqka"}
+{"kind":"slide","slide":6,"id":"p7q56i"}
+{"kind":"slide","slide":7,"id":"ixwgft"}
+{"kind":"slide","slide":8,"id":"nfsfk3"}
+{"kind":"slide","slide":9,"id":"nunfav"}
 {"kind":"image","slide":1,"id":"2","role":"fallback art plate","path":"fallback-data-url","bbox":[0,0,1280,720]}
 {"kind":"shape","slide":1,"id":"3","role":"cover contrast overlay","shapeType":"rect","bbox":[0,0,1280,720]}
 {"kind":"shape","slide":1,"id":"4","role":"cover accent rule","shapeType":"rect","bbox":[64,86,7,455]}
 {"kind":"textbox","slide":1,"id":"5","role":"kicker","text":"EXECUTIVE DECISION","textPreview":"EXECUTIVE DECISION","textChars":18,"textLines":1,"bbox":[86,88,520,26]}
 {"kind":"textbox","slide":1,"id":"6","role":"cover title","text":"Reduce Software Modernization Risk","textPreview":"Reduce Software Modernization Risk","textChars":34,"textLines":1,"bbox":[82,130,785,184]}
-{"kind":"textbox","slide":1,"id":"7","role":"cover subtitle","text":"Adopt an evidence-led refactoring model that improves modernization decisions, release readiness, and enterprise auditability.","textPreview":"Adopt an evidence-led refactoring model that improves modernization decisions, release readiness, and enterprise auditability.","textChars":126,"textLines":1,"bbox":[86,326,610,86]}
+{"kind":"textbox","slide":1,"id":"7","role":"cover subtitle","text":"Adopt a lean refactor factory that accelerates understood changes and applies deeper control only where business or technical risk warrants it.","textPreview":"Adopt a lean refactor factory that accelerates understood changes and applies deeper control only where business or technical risk warrants it.","textChars":143,"textLines":1,"bbox":[86,326,610,86]}
 {"kind":"shape","slide":1,"id":"8","role":"cover moment panel","shapeType":"roundRect","bbox":[86,456,390,92]}
-{"kind":"textbox","slide":1,"id":"9","role":"cover moment","text":"Standardize evidence.\nAccelerate decisions.","textPreview":"Standardize evidence. | Accelerate decisions.","textChars":43,"textLines":2,"bbox":[112,474,336,58]}
+{"kind":"textbox","slide":1,"id":"9","role":"cover moment","text":"Move fast by default.\nGovern by risk.","textPreview":"Move fast by default. | Govern by risk.","textChars":37,"textLines":2,"bbox":[112,474,336,58]}
 {"kind":"textbox","slide":1,"id":"10","role":"caption","text":"software refactor factory executive pitch","textPreview":"software refactor factory executive pitch","textChars":41,"textLines":1,"bbox":[64,674,420,22]}
 {"kind":"image","slide":2,"id":"2","role":"fallback art plate","path":"fallback-data-url","bbox":[0,0,1280,720]}
 {"kind":"shape","slide":2,"id":"3","role":"content contrast overlay","shapeType":"rect","bbox":[0,0,1280,720]}
@@ -56,8 +56,8 @@
 {"kind":"textbox","slide":3,"id":"5","role":"header","text":"03 / 09","textPreview":"03 / 09","textChars":7,"textLines":1,"bbox":[1114,34,104,24]}
 {"kind":"shape","slide":3,"id":"6","role":"header rule","shapeType":"rect","bbox":[64,64,1152,2]}
 {"kind":"shape","slide":3,"id":"7","role":"header marker","shapeType":"ellipse","bbox":[57,57,16,16]}
-{"kind":"textbox","slide":3,"id":"8","role":"title","text":"Move from fragmented analysis to governed refactor cases","textPreview":"Move from fragmented analysis to governed refactor cases","textChars":56,"textLines":1,"bbox":[64,86,860,142]}
-{"kind":"textbox","slide":3,"id":"9","role":"subtitle","text":"The factory turns remediation into a controlled case lifecycle with evidence gates.","textPreview":"The factory turns remediation into a controlled case lifecycle with evidence gates.","textChars":83,"textLines":1,"bbox":[66,234,720,70]}
+{"kind":"textbox","slide":3,"id":"8","role":"title","text":"Use the lightest path that protects business outcomes","textPreview":"Use the lightest path that protects business outcomes","textChars":53,"textLines":1,"bbox":[64,86,860,142]}
+{"kind":"textbox","slide":3,"id":"9","role":"subtitle","text":"Understood changes run straight through; semantic, cross-stack, data, or weak-evidence cases receive focused design and traceability.","textPreview":"Understood changes run straight through; semantic, cross-stack, data, or weak-evidence cases receive focused design and traceability.","textChars":133,"textLines":1,"bbox":[66,234,720,70]}
 {"kind":"shape","slide":3,"id":"10","role":"Today panel","shapeType":"roundRect","bbox":[104,314,464,256]}
 {"kind":"shape","slide":3,"id":"11","role":"Today accent","shapeType":"rect","bbox":[104,314,464,10]}
 {"kind":"textbox","slide":3,"id":"12","role":"Today title","text":"Today","textPreview":"Today","textChars":5,"textLines":1,"bbox":[132,348,340,30]}
@@ -66,20 +66,20 @@
 {"kind":"shape","slide":3,"id":"15","role":"Today bullet","shapeType":"ellipse","bbox":[134,442,12,12]}
 {"kind":"textbox","slide":3,"id":"16","role":"Today row","text":"Late semantic gaps","textPreview":"Late semantic gaps","textChars":18,"textLines":1,"bbox":[162,435,340,22]}
 {"kind":"shape","slide":3,"id":"17","role":"Today bullet","shapeType":"ellipse","bbox":[134,478,12,12]}
-{"kind":"textbox","slide":3,"id":"18","role":"Today row","text":"Manual evidence collection","textPreview":"Manual evidence collection","textChars":26,"textLines":1,"bbox":[162,471,340,22]}
+{"kind":"textbox","slide":3,"id":"18","role":"Today row","text":"Repeated prompting","textPreview":"Repeated prompting","textChars":18,"textLines":1,"bbox":[162,471,340,22]}
 {"kind":"shape","slide":3,"id":"19","role":"Today bullet","shapeType":"ellipse","bbox":[134,514,12,12]}
-{"kind":"textbox","slide":3,"id":"20","role":"Today row","text":"Inconsistent architecture decisions","textPreview":"Inconsistent architecture decisions","textChars":35,"textLines":1,"bbox":[162,507,340,22]}
-{"kind":"shape","slide":3,"id":"21","role":"With workbench panel","shapeType":"roundRect","bbox":[712,314,464,256]}
-{"kind":"shape","slide":3,"id":"22","role":"With workbench accent","shapeType":"rect","bbox":[712,314,464,10]}
-{"kind":"textbox","slide":3,"id":"23","role":"With workbench title","text":"With workbench","textPreview":"With workbench","textChars":14,"textLines":1,"bbox":[740,348,340,30]}
-{"kind":"shape","slide":3,"id":"24","role":"With workbench bullet","shapeType":"ellipse","bbox":[742,406,12,12]}
-{"kind":"textbox","slide":3,"id":"25","role":"With workbench row","text":"Standard case lifecycle","textPreview":"Standard case lifecycle","textChars":23,"textLines":1,"bbox":[770,399,340,22]}
-{"kind":"shape","slide":3,"id":"26","role":"With workbench bullet","shapeType":"ellipse","bbox":[742,442,12,12]}
-{"kind":"textbox","slide":3,"id":"27","role":"With workbench row","text":"Evidence gates","textPreview":"Evidence gates","textChars":14,"textLines":1,"bbox":[770,435,340,22]}
-{"kind":"shape","slide":3,"id":"28","role":"With workbench bullet","shapeType":"ellipse","bbox":[742,478,12,12]}
-{"kind":"textbox","slide":3,"id":"29","role":"With workbench row","text":"Reusable skill packs","textPreview":"Reusable skill packs","textChars":20,"textLines":1,"bbox":[770,471,340,22]}
-{"kind":"shape","slide":3,"id":"30","role":"With workbench bullet","shapeType":"ellipse","bbox":[742,514,12,12]}
-{"kind":"textbox","slide":3,"id":"31","role":"With workbench row","text":"Release-ready audit trail","textPreview":"Release-ready audit trail","textChars":25,"textLines":1,"bbox":[770,507,340,22]}
+{"kind":"textbox","slide":3,"id":"20","role":"Today row","text":"One-size-fits-all governance","textPreview":"One-size-fits-all governance","textChars":28,"textLines":1,"bbox":[162,507,340,22]}
+{"kind":"shape","slide":3,"id":"21","role":"With factory panel","shapeType":"roundRect","bbox":[712,314,464,256]}
+{"kind":"shape","slide":3,"id":"22","role":"With factory accent","shapeType":"rect","bbox":[712,314,464,10]}
+{"kind":"textbox","slide":3,"id":"23","role":"With factory title","text":"With factory","textPreview":"With factory","textChars":12,"textLines":1,"bbox":[740,348,340,30]}
+{"kind":"shape","slide":3,"id":"24","role":"With factory bullet","shapeType":"ellipse","bbox":[742,406,12,12]}
+{"kind":"textbox","slide":3,"id":"25","role":"With factory row","text":"One-request execution","textPreview":"One-request execution","textChars":21,"textLines":1,"bbox":[770,399,340,22]}
+{"kind":"shape","slide":3,"id":"26","role":"With factory bullet","shapeType":"ellipse","bbox":[742,442,12,12]}
+{"kind":"textbox","slide":3,"id":"27","role":"With factory row","text":"Fast path by default","textPreview":"Fast path by default","textChars":20,"textLines":1,"bbox":[770,435,340,22]}
+{"kind":"shape","slide":3,"id":"28","role":"With factory bullet","shapeType":"ellipse","bbox":[742,478,12,12]}
+{"kind":"textbox","slide":3,"id":"29","role":"With factory row","text":"Governed path by risk","textPreview":"Governed path by risk","textChars":21,"textLines":1,"bbox":[770,471,340,22]}
+{"kind":"shape","slide":3,"id":"30","role":"With factory bullet","shapeType":"ellipse","bbox":[742,514,12,12]}
+{"kind":"textbox","slide":3,"id":"31","role":"With factory row","text":"Complete change + validation","textPreview":"Complete change + validation","textChars":28,"textLines":1,"bbox":[770,507,340,22]}
 {"kind":"shape","slide":3,"id":"32","role":"transition badge","shapeType":"roundRect","bbox":[594,408,92,62]}
 {"kind":"textbox","slide":3,"id":"33","role":"transition arrow","text":">","textPreview":">","textChars":1,"textLines":1,"bbox":[626,420,30,28]}
 {"kind":"textbox","slide":3,"id":"34","role":"caption","text":"software refactor factory executive pitch","textPreview":"software refactor factory executive pitch","textChars":41,"textLines":1,"bbox":[64,674,420,22]}
@@ -110,7 +110,7 @@
 {"kind":"shape","slide":4,"id":"26","role":"metric accent: release readiness","shapeType":"rect","bbox":[634,476,492,7]}
 {"kind":"textbox","slide":4,"id":"27","role":"metric value","text":"Clearer","textPreview":"Clearer","textChars":7,"textLines":1,"bbox":[656,500,448,54]}
 {"kind":"textbox","slide":4,"id":"28","role":"metric label","text":"release readiness","textPreview":"release readiness","textChars":17,"textLines":1,"bbox":[658,558,444,38]}
-{"kind":"textbox","slide":4,"id":"29","role":"metric note","text":"evidence-backed gates","textPreview":"evidence-backed gates","textChars":21,"textLines":1,"bbox":[658,588,444,22]}
+{"kind":"textbox","slide":4,"id":"29","role":"metric note","text":"risk-sized review","textPreview":"risk-sized review","textChars":17,"textLines":1,"bbox":[658,588,444,22]}
 {"kind":"shape","slide":4,"id":"30","role":"impact note panel","shapeType":"roundRect","bbox":[872,164,300,96]}
 {"kind":"textbox","slide":4,"id":"31","role":"impact note label","text":"Pilot scorecard","textPreview":"Pilot scorecard","textChars":15,"textLines":1,"bbox":[900,186,220,20]}
 {"kind":"textbox","slide":4,"id":"32","role":"impact note body","text":"Measure outcomes against the current baseline before scaling.","textPreview":"Measure outcomes against the current baseline before scaling.","textChars":61,"textLines":1,"bbox":[900,216,224,30]}
@@ -121,32 +121,32 @@
 {"kind":"textbox","slide":5,"id":"5","role":"header","text":"05 / 09","textPreview":"05 / 09","textChars":7,"textLines":1,"bbox":[1114,34,104,24]}
 {"kind":"shape","slide":5,"id":"6","role":"header rule","shapeType":"rect","bbox":[64,64,1152,2]}
 {"kind":"shape","slide":5,"id":"7","role":"header marker","shapeType":"ellipse","bbox":[57,57,16,16]}
-{"kind":"textbox","slide":5,"id":"8","role":"title","text":"Acceleration comes from earlier decisions","textPreview":"Acceleration comes from earlier decisions","textChars":41,"textLines":1,"bbox":[64,86,870,142]}
-{"kind":"textbox","slide":5,"id":"9","role":"subtitle","text":"The model speeds up modernization by standardizing evidence and reducing rework, not by blindly generating code.","textPreview":"The model speeds up modernization by standardizing evidence and reducing rework, not by blindly generating code.","textChars":112,"textLines":1,"bbox":[66,234,720,70]}
+{"kind":"textbox","slide":5,"id":"8","role":"title","text":"Automate the work; concentrate human decisions","textPreview":"Automate the work; concentrate human decisions","textChars":46,"textLines":1,"bbox":[64,86,870,142]}
+{"kind":"textbox","slide":5,"id":"9","role":"subtitle","text":"Discovery, complete-change generation, and validation run end to end. Target spikes and work orders appear only when uncertainty or coordination requires them.","textPreview":"Discovery, complete-change generation, and validation run end to end. Target spikes and work orders appear only when uncertainty or coordination requires them.","textChars":159,"textLines":1,"bbox":[66,234,720,70]}
 {"kind":"shape","slide":5,"id":"10","role":"acceleration drivers panel","shapeType":"roundRect","bbox":[82,316,502,246]}
 {"kind":"shape","slide":5,"id":"11","role":"acceleration drivers accent","shapeType":"rect","bbox":[82,316,502,10]}
 {"kind":"textbox","slide":5,"id":"12","role":"acceleration drivers title","text":"What gets faster","textPreview":"What gets faster","textChars":16,"textLines":1,"bbox":[112,350,280,28]}
 {"kind":"shape","slide":5,"id":"13","role":"driver bullet","shapeType":"ellipse","bbox":[116,408,12,12]}
 {"kind":"textbox","slide":5,"id":"14","role":"driver text","text":"Object triage and prioritization","textPreview":"Object triage and prioritization","textChars":32,"textLines":1,"bbox":[146,401,340,22]}
 {"kind":"shape","slide":5,"id":"15","role":"driver bullet","shapeType":"ellipse","bbox":[116,442,12,12]}
-{"kind":"textbox","slide":5,"id":"16","role":"driver text","text":"Business intent approval","textPreview":"Business intent approval","textChars":24,"textLines":1,"bbox":[146,435,340,22]}
+{"kind":"textbox","slide":5,"id":"16","role":"driver text","text":"Source and dependency discovery","textPreview":"Source and dependency discovery","textChars":31,"textLines":1,"bbox":[146,435,340,22]}
 {"kind":"shape","slide":5,"id":"17","role":"driver bullet","shapeType":"ellipse","bbox":[116,476,12,12]}
 {"kind":"textbox","slide":5,"id":"18","role":"driver text","text":"Clean-core target decisions","textPreview":"Clean-core target decisions","textChars":27,"textLines":1,"bbox":[146,469,340,22]}
 {"kind":"shape","slide":5,"id":"19","role":"driver bullet","shapeType":"ellipse","bbox":[116,510,12,12]}
-{"kind":"textbox","slide":5,"id":"20","role":"driver text","text":"Design and release reviews","textPreview":"Design and release reviews","textChars":26,"textLines":1,"bbox":[146,503,340,22]}
+{"kind":"textbox","slide":5,"id":"20","role":"driver text","text":"Complete-change generation","textPreview":"Complete-change generation","textChars":26,"textLines":1,"bbox":[146,503,340,22]}
 {"kind":"shape","slide":5,"id":"21","role":"acceleration guardrail panel","shapeType":"roundRect","bbox":[664,316,502,246]}
 {"kind":"shape","slide":5,"id":"22","role":"acceleration guardrail accent","shapeType":"rect","bbox":[664,316,502,10]}
-{"kind":"textbox","slide":5,"id":"23","role":"guardrail title","text":"What does not get automated away","textPreview":"What does not get automated away","textChars":32,"textLines":1,"bbox":[694,350,380,28]}
+{"kind":"textbox","slide":5,"id":"23","role":"guardrail title","text":"Where human judgment remains","textPreview":"Where human judgment remains","textChars":28,"textLines":1,"bbox":[694,350,380,28]}
 {"kind":"shape","slide":5,"id":"24","role":"guardrail bullet","shapeType":"ellipse","bbox":[698,408,12,12]}
-{"kind":"textbox","slide":5,"id":"25","role":"guardrail text","text":"Business-owner sign-off","textPreview":"Business-owner sign-off","textChars":23,"textLines":1,"bbox":[728,401,340,22]}
+{"kind":"textbox","slide":5,"id":"25","role":"guardrail text","text":"Ambiguous business behavior","textPreview":"Ambiguous business behavior","textChars":27,"textLines":1,"bbox":[728,401,340,22]}
 {"kind":"shape","slide":5,"id":"26","role":"guardrail bullet","shapeType":"ellipse","bbox":[698,442,12,12]}
-{"kind":"textbox","slide":5,"id":"27","role":"guardrail text","text":"Architecture target choice","textPreview":"Architecture target choice","textChars":26,"textLines":1,"bbox":[728,435,340,22]}
+{"kind":"textbox","slide":5,"id":"27","role":"guardrail text","text":"Material architecture choices","textPreview":"Material architecture choices","textChars":29,"textLines":1,"bbox":[728,435,340,22]}
 {"kind":"shape","slide":5,"id":"28","role":"guardrail bullet","shapeType":"ellipse","bbox":[698,476,12,12]}
-{"kind":"textbox","slide":5,"id":"29","role":"guardrail text","text":"Validation evidence","textPreview":"Validation evidence","textChars":19,"textLines":1,"bbox":[728,469,340,22]}
+{"kind":"textbox","slide":5,"id":"29","role":"guardrail text","text":"Failed or missing validation","textPreview":"Failed or missing validation","textChars":28,"textLines":1,"bbox":[728,469,340,22]}
 {"kind":"shape","slide":5,"id":"30","role":"guardrail bullet","shapeType":"ellipse","bbox":[698,510,12,12]}
-{"kind":"textbox","slide":5,"id":"31","role":"guardrail text","text":"Release risk acceptance","textPreview":"Release risk acceptance","textChars":23,"textLines":1,"bbox":[728,503,340,22]}
+{"kind":"textbox","slide":5,"id":"31","role":"guardrail text","text":"High-risk release acceptance","textPreview":"High-risk release acceptance","textChars":28,"textLines":1,"bbox":[728,503,340,22]}
 {"kind":"shape","slide":5,"id":"32","role":"acceleration headline panel","shapeType":"roundRect","bbox":[314,590,652,54]}
-{"kind":"textbox","slide":5,"id":"33","role":"acceleration headline","text":"Speed comes from less rediscovery, less over-porting, and fewer late review loops.","textPreview":"Speed comes from less rediscovery, less over-porting, and fewer late review loops.","textChars":82,"textLines":1,"bbox":[346,606,590,20]}
+{"kind":"textbox","slide":5,"id":"33","role":"acceleration headline","text":"Speed comes from one flow, fewer handoffs, and controls applied only where risk warrants them.","textPreview":"Speed comes from one flow, fewer handoffs, and controls applied only where risk warrants them.","textChars":94,"textLines":1,"bbox":[330,606,622,20]}
 {"kind":"textbox","slide":5,"id":"34","role":"caption","text":"software refactor factory executive pitch","textPreview":"software refactor factory executive pitch","textChars":41,"textLines":1,"bbox":[64,674,420,22]}
 {"kind":"image","slide":6,"id":"2","role":"fallback art plate","path":"fallback-data-url","bbox":[0,0,1280,720]}
 {"kind":"shape","slide":6,"id":"3","role":"autonomy overlay","shapeType":"rect","bbox":[0,0,1280,720]}
@@ -154,8 +154,8 @@
 {"kind":"textbox","slide":6,"id":"5","role":"header","text":"06 / 09","textPreview":"06 / 09","textChars":7,"textLines":1,"bbox":[1114,34,104,24]}
 {"kind":"shape","slide":6,"id":"6","role":"header rule","shapeType":"rect","bbox":[64,64,1152,2]}
 {"kind":"shape","slide":6,"id":"7","role":"header marker","shapeType":"ellipse","bbox":[57,57,16,16]}
-{"kind":"textbox","slide":6,"id":"8","role":"title","text":"Build toward autonomous refactoring under evidence gates","textPreview":"Build toward autonomous refactoring under evidence gates","textChars":56,"textLines":1,"bbox":[64,86,900,142]}
-{"kind":"textbox","slide":6,"id":"9","role":"subtitle","text":"The workbench creates the machine-readable cases, policy gates, and validation loop required for safe autonomy.","textPreview":"The workbench creates the machine-readable cases, policy gates, and validation loop required for safe autonomy.","textChars":111,"textLines":1,"bbox":[66,234,720,70]}
+{"kind":"textbox","slide":6,"id":"8","role":"title","text":"Build autonomy by repeatable pattern and risk","textPreview":"Build autonomy by repeatable pattern and risk","textChars":45,"textLines":1,"bbox":[64,86,900,142]}
+{"kind":"textbox","slide":6,"id":"9","role":"subtitle","text":"Known patterns progress toward straight-through change and validation; uncertain or critical cases route to targeted human decisions.","textPreview":"Known patterns progress toward straight-through change and validation; uncertain or critical cases route to targeted human decisions.","textChars":133,"textLines":1,"bbox":[66,234,720,70]}
 {"kind":"shape","slide":6,"id":"10","role":"L1 card","shapeType":"roundRect","bbox":[74,326,196,156]}
 {"kind":"shape","slide":6,"id":"11","role":"L1 badge","shapeType":"ellipse","bbox":[92,348,44,44]}
 {"kind":"textbox","slide":6,"id":"12","role":"L1 text","text":"L1","textPreview":"L1","textChars":2,"textLines":1,"bbox":[92,360,44,18]}
@@ -172,13 +172,13 @@
 {"kind":"shape","slide":6,"id":"23","role":"L3 badge","shapeType":"ellipse","bbox":[548,348,44,44]}
 {"kind":"textbox","slide":6,"id":"24","role":"L3 text","text":"L3","textPreview":"L3","textChars":2,"textLines":1,"bbox":[548,360,44,18]}
 {"kind":"textbox","slide":6,"id":"25","role":"L3 label","text":"Generate","textPreview":"Generate","textChars":8,"textLines":1,"bbox":[550,414,150,24]}
-{"kind":"textbox","slide":6,"id":"26","role":"L3 body","text":"Create skeletons and semantic diffs","textPreview":"Create skeletons and semantic diffs","textChars":35,"textLines":1,"bbox":[550,454,150,42]}
+{"kind":"textbox","slide":6,"id":"26","role":"L3 body","text":"Create complete changes and tests","textPreview":"Create complete changes and tests","textChars":33,"textLines":1,"bbox":[550,454,150,42]}
 {"kind":"textbox","slide":6,"id":"27","role":"autonomy connector","text":">","textPreview":">","textChars":1,"textLines":1,"bbox":[730,394,24,24]}
 {"kind":"shape","slide":6,"id":"28","role":"L4 card","shapeType":"roundRect","bbox":[758,326,196,184]}
 {"kind":"shape","slide":6,"id":"29","role":"L4 badge","shapeType":"ellipse","bbox":[776,348,44,44]}
 {"kind":"textbox","slide":6,"id":"30","role":"L4 text","text":"L4","textPreview":"L4","textChars":2,"textLines":1,"bbox":[776,360,44,18]}
-{"kind":"textbox","slide":6,"id":"31","role":"L4 label","text":"Autonomous case","textPreview":"Autonomous case","textChars":15,"textLines":1,"bbox":[778,414,150,24]}
-{"kind":"textbox","slide":6,"id":"32","role":"L4 body","text":"Run low-risk cases through gated validation","textPreview":"Run low-risk cases through gated validation","textChars":43,"textLines":1,"bbox":[778,454,150,42]}
+{"kind":"textbox","slide":6,"id":"31","role":"L4 label","text":"Straight-through case","textPreview":"Straight-through case","textChars":21,"textLines":1,"bbox":[778,414,150,24]}
+{"kind":"textbox","slide":6,"id":"32","role":"L4 body","text":"Run known patterns through validation","textPreview":"Run known patterns through validation","textChars":37,"textLines":1,"bbox":[778,454,150,42]}
 {"kind":"textbox","slide":6,"id":"33","role":"autonomy connector","text":">","textPreview":">","textChars":1,"textLines":1,"bbox":[958,394,24,24]}
 {"kind":"shape","slide":6,"id":"34","role":"L5 card","shapeType":"roundRect","bbox":[986,326,196,156]}
 {"kind":"shape","slide":6,"id":"35","role":"L5 badge","shapeType":"ellipse","bbox":[1004,348,44,44]}
@@ -186,7 +186,7 @@
 {"kind":"textbox","slide":6,"id":"37","role":"L5 label","text":"Autonomous factory","textPreview":"Autonomous factory","textChars":18,"textLines":1,"bbox":[1006,414,150,24]}
 {"kind":"textbox","slide":6,"id":"38","role":"L5 body","text":"Exception review for policy-approved patterns","textPreview":"Exception review for policy-approved patterns","textChars":45,"textLines":1,"bbox":[1006,454,150,42]}
 {"kind":"shape","slide":6,"id":"39","role":"autonomy foundation panel","shapeType":"roundRect","bbox":[212,560,856,58]}
-{"kind":"textbox","slide":6,"id":"40","role":"autonomy target statement","text":"Near-term target: L4 for selected low/medium-risk patterns; L5 only after policy, evidence, and validation gates prove stable.","textPreview":"Near-term target: L4 for selected low/medium-risk patterns; L5 only after policy, evidence, and validation gates prove stable.","textChars":126,"textLines":1,"bbox":[246,578,790,18]}
+{"kind":"textbox","slide":6,"id":"40","role":"autonomy target statement","text":"Near-term target: L4 for known low/medium-risk patterns; exceptions route to people, and L5 follows proven policy and validation.","textPreview":"Near-term target: L4 for known low/medium-risk patterns; exceptions route to people, and L5 follows proven policy and validation.","textChars":129,"textLines":1,"bbox":[230,578,820,18]}
 {"kind":"textbox","slide":6,"id":"41","role":"caption","text":"software refactor factory executive pitch","textPreview":"software refactor factory executive pitch","textChars":41,"textLines":1,"bbox":[64,674,420,22]}
 {"kind":"image","slide":7,"id":"2","role":"fallback art plate","path":"fallback-data-url","bbox":[0,0,1280,720]}
 {"kind":"shape","slide":7,"id":"3","role":"artifact overlay","shapeType":"rect","bbox":[0,0,1280,720]}
@@ -194,44 +194,44 @@
 {"kind":"textbox","slide":7,"id":"5","role":"header","text":"07 / 09","textPreview":"07 / 09","textChars":7,"textLines":1,"bbox":[1114,34,104,24]}
 {"kind":"shape","slide":7,"id":"6","role":"header rule","shapeType":"rect","bbox":[64,64,1152,2]}
 {"kind":"shape","slide":7,"id":"7","role":"header marker","shapeType":"ellipse","bbox":[57,57,16,16]}
-{"kind":"textbox","slide":7,"id":"8","role":"title","text":"Evidence gates make refactor status auditable","textPreview":"Evidence gates make refactor status auditable","textChars":45,"textLines":1,"bbox":[64,86,820,142]}
-{"kind":"textbox","slide":7,"id":"9","role":"subtitle","text":"Leaders can see why a case is ready, blocked, or unsafe to ship without reconstructing the analysis.","textPreview":"Leaders can see why a case is ready, blocked, or unsafe to ship without reconstructing the analysis.","textChars":100,"textLines":1,"bbox":[66,234,720,70]}
+{"kind":"textbox","slide":7,"id":"8","role":"title","text":"Make every complete change auditable","textPreview":"Make every complete change auditable","textChars":36,"textLines":1,"bbox":[64,86,820,142]}
+{"kind":"textbox","slide":7,"id":"9","role":"subtitle","text":"Portable case artifacts support release review; an optional DuckDB projection adds module and portfolio visibility without burdening every case.","textPreview":"Portable case artifacts support release review; an optional DuckDB projection adds module and portfolio visibility without burdening every case.","textChars":144,"textLines":1,"bbox":[66,234,720,70]}
 {"kind":"shape","slide":7,"id":"10","role":"artifact folder 01-case","shapeType":"roundRect","bbox":[64,336,142,144]}
 {"kind":"shape","slide":7,"id":"11","role":"folder accent","shapeType":"rect","bbox":[64,336,142,10]}
 {"kind":"textbox","slide":7,"id":"12","role":"folder 01-case","text":"01-case","textPreview":"01-case","textChars":7,"textLines":1,"bbox":[76,358,118,18]}
-{"kind":"textbox","slide":7,"id":"13","role":"gate case-summary","text":"case-summary","textPreview":"case-summary","textChars":12,"textLines":1,"bbox":[76,394,118,42]}
-{"kind":"textbox","slide":7,"id":"14","role":"gate note","text":"Required before next stage","textPreview":"Required before next stage","textChars":26,"textLines":1,"bbox":[76,444,116,24]}
-{"kind":"shape","slide":7,"id":"15","role":"artifact folder 02-code","shapeType":"roundRect","bbox":[228,336,142,144]}
+{"kind":"textbox","slide":7,"id":"13","role":"gate scope + mode","text":"scope + mode","textPreview":"scope + mode","textChars":12,"textLines":1,"bbox":[76,394,118,42]}
+{"kind":"textbox","slide":7,"id":"14","role":"gate note","text":"Minimum case record","textPreview":"Minimum case record","textChars":19,"textLines":1,"bbox":[76,444,116,24]}
+{"kind":"shape","slide":7,"id":"15","role":"artifact folder 02-source","shapeType":"roundRect","bbox":[228,336,142,144]}
 {"kind":"shape","slide":7,"id":"16","role":"folder accent","shapeType":"rect","bbox":[228,336,142,10]}
-{"kind":"textbox","slide":7,"id":"17","role":"folder 02-code","text":"02-code","textPreview":"02-code","textChars":7,"textLines":1,"bbox":[240,358,118,18]}
-{"kind":"textbox","slide":7,"id":"18","role":"gate dependency graph","text":"dependency graph","textPreview":"dependency graph","textChars":16,"textLines":1,"bbox":[240,394,118,42]}
-{"kind":"textbox","slide":7,"id":"19","role":"gate note","text":"Required before next stage","textPreview":"Required before next stage","textChars":26,"textLines":1,"bbox":[240,444,116,24]}
-{"kind":"shape","slide":7,"id":"20","role":"artifact folder 03-intent","shapeType":"roundRect","bbox":[392,336,142,144]}
+{"kind":"textbox","slide":7,"id":"17","role":"folder 02-source","text":"02-source","textPreview":"02-source","textChars":9,"textLines":1,"bbox":[240,358,118,18]}
+{"kind":"textbox","slide":7,"id":"18","role":"gate relevant baseline","text":"relevant baseline","textPreview":"relevant baseline","textChars":17,"textLines":1,"bbox":[240,394,118,42]}
+{"kind":"textbox","slide":7,"id":"19","role":"gate note","text":"Minimum case record","textPreview":"Minimum case record","textChars":19,"textLines":1,"bbox":[240,444,116,24]}
+{"kind":"shape","slide":7,"id":"20","role":"artifact folder [03-intent]","shapeType":"roundRect","bbox":[392,336,142,144]}
 {"kind":"shape","slide":7,"id":"21","role":"folder accent","shapeType":"rect","bbox":[392,336,142,10]}
-{"kind":"textbox","slide":7,"id":"22","role":"folder 03-intent","text":"03-intent","textPreview":"03-intent","textChars":9,"textLines":1,"bbox":[404,358,118,18]}
-{"kind":"textbox","slide":7,"id":"23","role":"gate intent-map","text":"intent-map","textPreview":"intent-map","textChars":10,"textLines":1,"bbox":[404,394,118,42]}
-{"kind":"textbox","slide":7,"id":"24","role":"gate note","text":"Required before next stage","textPreview":"Required before next stage","textChars":26,"textLines":1,"bbox":[404,444,116,24]}
-{"kind":"shape","slide":7,"id":"25","role":"artifact folder 04-target","shapeType":"roundRect","bbox":[556,336,142,144]}
+{"kind":"textbox","slide":7,"id":"22","role":"folder [03-intent]","text":"[03-intent]","textPreview":"[03-intent]","textChars":11,"textLines":1,"bbox":[404,358,118,18]}
+{"kind":"textbox","slide":7,"id":"23","role":"gate when non-obvious","text":"when non-obvious","textPreview":"when non-obvious","textChars":16,"textLines":1,"bbox":[404,394,118,42]}
+{"kind":"textbox","slide":7,"id":"24","role":"gate note","text":"Conditional artifact","textPreview":"Conditional artifact","textChars":20,"textLines":1,"bbox":[404,444,116,24]}
+{"kind":"shape","slide":7,"id":"25","role":"artifact folder [04-target]","shapeType":"roundRect","bbox":[556,336,142,144]}
 {"kind":"shape","slide":7,"id":"26","role":"folder accent","shapeType":"rect","bbox":[556,336,142,10]}
-{"kind":"textbox","slide":7,"id":"27","role":"folder 04-target","text":"04-target","textPreview":"04-target","textChars":9,"textLines":1,"bbox":[568,358,118,18]}
-{"kind":"textbox","slide":7,"id":"28","role":"gate target-design","text":"target-design","textPreview":"target-design","textChars":13,"textLines":1,"bbox":[568,394,118,42]}
-{"kind":"textbox","slide":7,"id":"29","role":"gate note","text":"Required before next stage","textPreview":"Required before next stage","textChars":26,"textLines":1,"bbox":[568,444,116,24]}
-{"kind":"shape","slide":7,"id":"30","role":"artifact folder 05-refactor","shapeType":"roundRect","bbox":[720,336,142,144]}
+{"kind":"textbox","slide":7,"id":"27","role":"folder [04-target]","text":"[04-target]","textPreview":"[04-target]","textChars":11,"textLines":1,"bbox":[568,358,118,18]}
+{"kind":"textbox","slide":7,"id":"28","role":"gate when uncertain","text":"when uncertain","textPreview":"when uncertain","textChars":14,"textLines":1,"bbox":[568,394,118,42]}
+{"kind":"textbox","slide":7,"id":"29","role":"gate note","text":"Conditional artifact","textPreview":"Conditional artifact","textChars":20,"textLines":1,"bbox":[568,444,116,24]}
+{"kind":"shape","slide":7,"id":"30","role":"artifact folder 05-change","shapeType":"roundRect","bbox":[720,336,142,144]}
 {"kind":"shape","slide":7,"id":"31","role":"folder accent","shapeType":"rect","bbox":[720,336,142,10]}
-{"kind":"textbox","slide":7,"id":"32","role":"folder 05-refactor","text":"05-refactor","textPreview":"05-refactor","textChars":11,"textLines":1,"bbox":[732,358,118,18]}
-{"kind":"textbox","slide":7,"id":"33","role":"gate semantic diff","text":"semantic diff","textPreview":"semantic diff","textChars":13,"textLines":1,"bbox":[732,394,118,42]}
-{"kind":"textbox","slide":7,"id":"34","role":"gate note","text":"Required before next stage","textPreview":"Required before next stage","textChars":26,"textLines":1,"bbox":[732,444,116,24]}
+{"kind":"textbox","slide":7,"id":"32","role":"folder 05-change","text":"05-change","textPreview":"05-change","textChars":9,"textLines":1,"bbox":[732,358,118,18]}
+{"kind":"textbox","slide":7,"id":"33","role":"gate change manifest","text":"change manifest","textPreview":"change manifest","textChars":15,"textLines":1,"bbox":[732,394,118,42]}
+{"kind":"textbox","slide":7,"id":"34","role":"gate note","text":"Minimum case record","textPreview":"Minimum case record","textChars":19,"textLines":1,"bbox":[732,444,116,24]}
 {"kind":"shape","slide":7,"id":"35","role":"artifact folder 06-validation","shapeType":"roundRect","bbox":[884,336,142,144]}
 {"kind":"shape","slide":7,"id":"36","role":"folder accent","shapeType":"rect","bbox":[884,336,142,10]}
 {"kind":"textbox","slide":7,"id":"37","role":"folder 06-validation","text":"06-validation","textPreview":"06-validation","textChars":13,"textLines":1,"bbox":[896,358,118,18]}
-{"kind":"textbox","slide":7,"id":"38","role":"gate validation-results","text":"validation-results","textPreview":"validation-results","textChars":18,"textLines":1,"bbox":[896,394,118,42]}
-{"kind":"textbox","slide":7,"id":"39","role":"gate note","text":"Required before release","textPreview":"Required before release","textChars":23,"textLines":1,"bbox":[896,444,116,24]}
+{"kind":"textbox","slide":7,"id":"38","role":"gate observed results","text":"observed results","textPreview":"observed results","textChars":16,"textLines":1,"bbox":[896,394,118,42]}
+{"kind":"textbox","slide":7,"id":"39","role":"gate note","text":"Minimum case record","textPreview":"Minimum case record","textChars":19,"textLines":1,"bbox":[896,444,116,24]}
 {"kind":"shape","slide":7,"id":"40","role":"artifact folder 07-release","shapeType":"roundRect","bbox":[1048,336,142,144]}
 {"kind":"shape","slide":7,"id":"41","role":"folder accent","shapeType":"rect","bbox":[1048,336,142,10]}
 {"kind":"textbox","slide":7,"id":"42","role":"folder 07-release","text":"07-release","textPreview":"07-release","textChars":10,"textLines":1,"bbox":[1060,358,118,18]}
-{"kind":"textbox","slide":7,"id":"43","role":"gate release package","text":"release package","textPreview":"release package","textChars":15,"textLines":1,"bbox":[1060,394,118,42]}
-{"kind":"textbox","slide":7,"id":"44","role":"gate note","text":"Required before release","textPreview":"Required before release","textChars":23,"textLines":1,"bbox":[1060,444,116,24]}
-{"kind":"textbox","slide":7,"id":"45","role":"artifact rule","text":"Rule: chat can explain a decision, but artifacts prove it.","textPreview":"Rule: chat can explain a decision, but artifacts prove it.","textChars":58,"textLines":1,"bbox":[286,536,700,30]}
+{"kind":"textbox","slide":7,"id":"43","role":"gate package + portfolio","text":"package + portfolio","textPreview":"package + portfolio","textChars":19,"textLines":1,"bbox":[1060,394,118,42]}
+{"kind":"textbox","slide":7,"id":"44","role":"gate note","text":"Minimum case record","textPreview":"Minimum case record","textChars":19,"textLines":1,"bbox":[1060,444,116,24]}
+{"kind":"textbox","slide":7,"id":"45","role":"artifact rule","text":"Minimum trace: intent or invariant → change → validation → release.","textPreview":"Minimum trace: intent or invariant → change → validation → release.","textChars":67,"textLines":1,"bbox":[226,536,820,30]}
 {"kind":"textbox","slide":7,"id":"46","role":"caption","text":"software refactor factory executive pitch","textPreview":"software refactor factory executive pitch","textChars":41,"textLines":1,"bbox":[64,674,420,22]}
 {"kind":"image","slide":8,"id":"2","role":"fallback art plate","path":"fallback-data-url","bbox":[0,0,1280,720]}
 {"kind":"shape","slide":8,"id":"3","role":"start overlay","shapeType":"rect","bbox":[0,0,1280,720]}
@@ -260,7 +260,7 @@
 {"kind":"shape","slide":8,"id":"26","role":"start number circle","shapeType":"ellipse","bbox":[662,496,50,50]}
 {"kind":"textbox","slide":8,"id":"27","role":"start number","text":"4","textPreview":"4","textChars":1,"textLines":1,"bbox":[662,508,50,24]}
 {"kind":"textbox","slide":8,"id":"28","role":"start label","text":"Exit","textPreview":"Exit","textChars":4,"textLines":1,"bbox":[732,490,360,24]}
-{"kind":"textbox","slide":8,"id":"29","role":"start body","text":"Scale decision with repeatable gates, tool adapters, and case artifact templates.","textPreview":"Scale decision with repeatable gates, tool adapters, and case artifact templates.","textChars":81,"textLines":1,"bbox":[732,526,360,36]}
+{"kind":"textbox","slide":8,"id":"29","role":"start body","text":"Scale decision with measured fast/governed routing, tool adapters, and lean case templates.","textPreview":"Scale decision with measured fast/governed routing, tool adapters, and lean case templates.","textChars":91,"textLines":1,"bbox":[732,526,360,36]}
 {"kind":"textbox","slide":8,"id":"30","role":"caption","text":"software refactor factory executive pitch","textPreview":"software refactor factory executive pitch","textChars":41,"textLines":1,"bbox":[64,674,420,22]}
 {"kind":"image","slide":9,"id":"2","role":"fallback art plate","path":"fallback-data-url","bbox":[0,0,1280,720]}
 {"kind":"shape","slide":9,"id":"3","role":"decision ask overlay","shapeType":"rect","bbox":[0,0,1280,720]}
@@ -268,8 +268,8 @@
 {"kind":"textbox","slide":9,"id":"5","role":"header","text":"09 / 09","textPreview":"09 / 09","textChars":7,"textLines":1,"bbox":[1114,34,104,24]}
 {"kind":"shape","slide":9,"id":"6","role":"header rule","shapeType":"rect","bbox":[64,64,1152,2]}
 {"kind":"shape","slide":9,"id":"7","role":"header marker","shapeType":"ellipse","bbox":[57,57,16,16]}
-{"kind":"textbox","slide":9,"id":"8","role":"title","text":"Approve the pilot and make evidence the standard","textPreview":"Approve the pilot and make evidence the standard","textChars":48,"textLines":1,"bbox":[64,86,840,142]}
-{"kind":"textbox","slide":9,"id":"9","role":"subtitle","text":"The ask is not to fund a large platform build. It is to standardize how refactor decisions are made.","textPreview":"The ask is not to fund a large platform build. It is to standardize how refactor decisions are made.","textChars":100,"textLines":1,"bbox":[66,234,720,70]}
+{"kind":"textbox","slide":9,"id":"8","role":"title","text":"Approve a refactor factory pilot","textPreview":"Approve a refactor factory pilot","textChars":32,"textLines":1,"bbox":[64,86,840,142]}
+{"kind":"textbox","slide":9,"id":"9","role":"subtitle","text":"Fund a focused pilot that generates complete changes quickly, escalates only material risk, and proves a credible path to autonomous refactoring.","textPreview":"Fund a focused pilot that generates complete changes quickly, escalates only material risk, and proves a credible path to autonomous refactoring.","textChars":145,"textLines":1,"bbox":[66,234,720,70]}
 {"kind":"shape","slide":9,"id":"10","role":"decision panel","shapeType":"roundRect","bbox":[84,314,520,250]}
 {"kind":"textbox","slide":9,"id":"11","role":"decision label","text":"Decision requested","textPreview":"Decision requested","textChars":18,"textLines":1,"bbox":[118,346,320,24]}
 {"kind":"textbox","slide":9,"id":"12","role":"decision body","text":"Approve a 30-day pilot using 5-10 high-risk refactor candidates across one product area.","textPreview":"Approve a 30-day pilot using 5-10 high-risk refactor candidates across one product area.","textChars":88,"textLines":1,"bbox":[118,394,408,82]}

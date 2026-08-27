@@ -54,17 +54,17 @@ const STAGES = [
   ["2", "Understand code", "code-intelligence", "Source, callers, data, risks, traces"],
   ["3", "Separate intent", "intent-separation", "Behaviors to keep, mechanics to retire"],
   ["4", "Explore target", "target-architecture", "Platform services, APIs, patterns"],
-  ["5", "Refactor", "refactor-generation", "Minimal patch, semantic diff, config"],
+  ["5", "Generate change", "refactor-generation", "Complete change; optional spike"],
   ["6", "Validate", "refactor-validation", "Tests, static analysis, scenarios, traces"],
-  ["7", "Ship evidence", "release-evidence", "Change request, risk, rollback"]
+  ["7", "Release", "release-evidence", "Release package; portfolio view"]
 ];
 
 const SLIDES = [
   {
     kicker: "EXECUTIVE DECISION",
     title: "Reduce Software Modernization Risk",
-    subtitle: "Adopt an evidence-led refactoring model that improves modernization decisions, release readiness, and enterprise auditability.",
-    moment: "Standardize evidence.\nAccelerate decisions.",
+    subtitle: "Adopt a lean refactor factory that accelerates understood changes and applies deeper control only where business or technical risk warrants it.",
+    moment: "Move fast by default.\nGovern by risk.",
     notes: "Open with outcomes: risk reduction, governance, throughput, and auditability.",
     sources: ["pack", "sample"],
     layout: "cover"
@@ -84,8 +84,8 @@ const SLIDES = [
   },
   {
     kicker: "BEFORE / AFTER",
-    title: "Move from fragmented analysis to governed refactor cases",
-    subtitle: "The factory turns remediation into a controlled case lifecycle with evidence gates.",
+    title: "Use the lightest path that protects business outcomes",
+    subtitle: "Understood changes run straight through; semantic, cross-stack, data, or weak-evidence cases receive focused design and traceability.",
     sources: ["pack"],
     layout: "beforeAfter"
   },
@@ -99,25 +99,25 @@ const SLIDES = [
   },
   {
     kicker: "CONTROLLED ACCELERATION",
-    title: "Acceleration comes from earlier decisions",
-    subtitle: "The model speeds up modernization by standardizing evidence and reducing rework, not by blindly generating code.",
-    notes: "Use this slide to avoid overpromising automation. The pitch is controlled acceleration through evidence discipline.",
+    title: "Automate the work; concentrate human decisions",
+    subtitle: "Discovery, complete-change generation, and validation run end to end. Target spikes and work orders appear only when uncertainty or coordination requires them.",
+    notes: "The acceleration case is fewer handoffs and proportionate control, not code generation alone.",
     sources: ["pack"],
     layout: "acceleration"
   },
   {
     kicker: "AUTONOMY ROADMAP",
-    title: "Build toward autonomous refactoring under evidence gates",
-    subtitle: "The workbench creates the machine-readable cases, policy gates, and validation loop required for safe autonomy.",
+    title: "Build autonomy by repeatable pattern and risk",
+    subtitle: "Known patterns progress toward straight-through change and validation; uncertain or critical cases route to targeted human decisions.",
     notes: "Use this to explain L1-L5 without promising full autonomy for high-risk processes.",
     sources: ["pack"],
     layout: "autonomy"
   },
   {
     kicker: "GOVERNANCE",
-    title: "Evidence gates make refactor status auditable",
-    subtitle: "Leaders can see why a case is ready, blocked, or unsafe to ship without reconstructing the analysis.",
-    notes: "Use this to pitch dashboardability and auditability.",
+    title: "Make every complete change auditable",
+    subtitle: "Portable case artifacts support release review; an optional DuckDB projection adds module and portfolio visibility without burdening every case.",
+    notes: "Position reporting as an optional projection, not workflow overhead.",
     sources: ["pack"],
     layout: "artifacts"
   },
@@ -129,7 +129,7 @@ const SLIDES = [
       ["Scope", "5-10 refactor candidates from static analysis, incidents, and usage inventory."],
       ["Team", "Sponsor, architect, service owner, senior engineer, QA lead, and release manager."],
       ["Measures", "Cycle time, obsolete code retired, design rework avoided, validation gaps found."],
-      ["Exit", "Scale decision with repeatable gates, tool adapters, and case artifact templates."]
+      ["Exit", "Scale decision with measured fast/governed routing, tool adapters, and lean case templates."]
     ],
     notes: "Make the adoption request concrete and low-risk.",
     sources: ["pack"],
@@ -137,8 +137,8 @@ const SLIDES = [
   },
   {
     kicker: "DECISION ASK",
-    title: "Approve the pilot and make evidence the standard",
-    subtitle: "The ask is not to fund a large platform build. It is to standardize how refactor decisions are made.",
+    title: "Approve a refactor factory pilot",
+    subtitle: "Fund a focused pilot that generates complete changes quickly, escalates only material risk, and proves a credible path to autonomous refactoring.",
     notes: "Close with a concrete decision request.",
     sources: ["sample"],
     layout: "decisionAsk"
@@ -759,8 +759,8 @@ async function slideArtifacts(presentation, idx) {
   addShape(slide, "rect", 0, 0, W, H, "#FFFFFFDC", TRANSPARENT, 0, { slideNo: idx, role: "artifact overlay" });
   addHeader(slide, idx, data.kicker, idx, SLIDES.length);
   addTitleBlock(slide, idx, data.title, data.subtitle, 64, 86, 820);
-  const folders = ["01-case", "02-code", "03-intent", "04-target", "05-refactor", "06-validation", "07-release"];
-  const gates = ["case-summary", "dependency graph", "intent-map", "target-design", "semantic diff", "validation-results", "release package"];
+  const folders = ["01-case", "02-source", "[03-intent]", "[04-target]", "05-change", "06-validation", "07-release"];
+  const gates = ["scope + mode", "relevant baseline", "when non-obvious", "when uncertain", "change manifest", "observed results", "package + portfolio"];
   folders.forEach((folder, i) => {
     const x = 64 + i * 164;
     addShape(slide, "roundRect", x, 336, 142, 144, WHITE, "#D0D5DD", 1.1, { slideNo: idx, role: `artifact folder ${folder}` });
@@ -779,14 +779,14 @@ async function slideArtifacts(presentation, idx) {
       face: BODY_FACE,
       role: `gate ${gates[i]}`,
     });
-    addText(slide, idx, i < 5 ? "Required before next stage" : "Required before release", x + 12, 444, 116, 24, {
+    addText(slide, idx, [2, 3].includes(i) ? "Conditional artifact" : "Minimum case record", x + 12, 444, 116, 24, {
       size: 9,
       color: MUTED,
       face: BODY_FACE,
       role: "gate note",
     });
   });
-  addText(slide, idx, "Rule: chat can explain a decision, but artifacts prove it.", 286, 536, 700, 30, {
+  addText(slide, idx, "Minimum trace: intent or invariant → change → validation → release.", 226, 536, 820, 30, {
     size: 21,
     color: INK,
     bold: true,
@@ -982,8 +982,8 @@ async function slideBeforeAfter(presentation, idx) {
   addHeader(slide, idx, data.kicker, idx, SLIDES.length);
   addTitleBlock(slide, idx, data.title, data.subtitle, 64, 86, 860);
   const columns = [
-    ["Today", CORAL, ["Fragmented analysis", "Late semantic gaps", "Manual evidence collection", "Inconsistent architecture decisions"]],
-    ["With workbench", GREEN, ["Standard case lifecycle", "Evidence gates", "Reusable skill packs", "Release-ready audit trail"]]
+    ["Today", CORAL, ["Fragmented analysis", "Late semantic gaps", "Repeated prompting", "One-size-fits-all governance"]],
+    ["With factory", GREEN, ["One-request execution", "Fast path by default", "Governed path by risk", "Complete change + validation"]]
   ];
   columns.forEach(([title, color, rows], i) => {
     const x = i === 0 ? 104 : 712;
@@ -1031,7 +1031,7 @@ async function slideImpact(presentation, idx) {
     ["20-40%", "less manual analysis effort", "illustrative pilot target", ACCENT],
     ["Higher", "legacy-code retirement rate", "architecture health signal", GREEN],
     ["Fewer", "design rework loops", "semantic gaps found earlier", GOLD],
-    ["Clearer", "release readiness", "evidence-backed gates", CORAL]
+    ["Clearer", "release readiness", "risk-sized review", CORAL]
   ];
   metrics.forEach(([value, label, note, color], i) => {
     const x = 86 + (i % 2) * 548;
@@ -1075,9 +1075,9 @@ async function slideAcceleration(presentation, idx) {
   });
   const drivers = [
     "Object triage and prioritization",
-    "Business intent approval",
+    "Source and dependency discovery",
     "Clean-core target decisions",
-    "Design and release reviews"
+    "Complete-change generation"
   ];
   drivers.forEach((driver, i) => {
     addShape(slide, "ellipse", 116, 408 + i * 34, 12, 12, GREEN, TRANSPARENT, 0, { slideNo: idx, role: "driver bullet" });
@@ -1091,7 +1091,7 @@ async function slideAcceleration(presentation, idx) {
 
   addShape(slide, "roundRect", 664, 316, 502, 246, WHITE, "#D0D5DD", 1.2, { slideNo: idx, role: "acceleration guardrail panel" });
   addShape(slide, "rect", 664, 316, 502, 10, CORAL, TRANSPARENT, 0, { slideNo: idx, role: "acceleration guardrail accent" });
-  addText(slide, idx, "What does not get automated away", 694, 350, 380, 28, {
+  addText(slide, idx, "Where human judgment remains", 694, 350, 380, 28, {
     size: 22,
     color: CORAL,
     bold: true,
@@ -1099,10 +1099,10 @@ async function slideAcceleration(presentation, idx) {
     role: "guardrail title",
   });
   const guardrails = [
-    "Business-owner sign-off",
-    "Architecture target choice",
-    "Validation evidence",
-    "Release risk acceptance"
+    "Ambiguous business behavior",
+    "Material architecture choices",
+    "Failed or missing validation",
+    "High-risk release acceptance"
   ];
   guardrails.forEach((guardrail, i) => {
     addShape(slide, "ellipse", 698, 408 + i * 34, 12, 12, CORAL, TRANSPARENT, 0, { slideNo: idx, role: "guardrail bullet" });
@@ -1115,7 +1115,7 @@ async function slideAcceleration(presentation, idx) {
   });
 
   addShape(slide, "roundRect", 314, 590, 652, 54, "#F3F1FF", ACCENT, 1.2, { slideNo: idx, role: "acceleration headline panel" });
-  addText(slide, idx, "Speed comes from less rediscovery, less over-porting, and fewer late review loops.", 346, 606, 590, 20, {
+  addText(slide, idx, "Speed comes from one flow, fewer handoffs, and controls applied only where risk warrants them.", 330, 606, 622, 20, {
     size: 15,
     color: ACCENT_DARK,
     bold: true,
@@ -1139,8 +1139,8 @@ async function slideAutonomy(presentation, idx) {
   const levels = [
     ["L1", "Assist", "Explain code and summarize evidence"],
     ["L2", "Recommend", "Propose intent split and target options"],
-    ["L3", "Generate", "Create skeletons and semantic diffs"],
-    ["L4", "Autonomous case", "Run low-risk cases through gated validation"],
+    ["L3", "Generate", "Create complete changes and tests"],
+    ["L4", "Straight-through case", "Run known patterns through validation"],
     ["L5", "Autonomous factory", "Exception review for policy-approved patterns"]
   ];
   const colors = [MUTED, ACCENT, GOLD, GREEN, NAVY];
@@ -1185,7 +1185,7 @@ async function slideAutonomy(presentation, idx) {
   });
 
   addShape(slide, "roundRect", 212, 560, 856, 58, "#F3F1FF", ACCENT, 1.2, { slideNo: idx, role: "autonomy foundation panel" });
-  addText(slide, idx, "Near-term target: L4 for selected low/medium-risk patterns; L5 only after policy, evidence, and validation gates prove stable.", 246, 578, 790, 18, {
+  addText(slide, idx, "Near-term target: L4 for known low/medium-risk patterns; exceptions route to people, and L5 follows proven policy and validation.", 230, 578, 820, 18, {
     size: 14,
     color: ACCENT_DARK,
     bold: true,

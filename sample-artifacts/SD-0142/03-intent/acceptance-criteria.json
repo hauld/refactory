@@ -1,0 +1,29 @@
+{
+  "caseId": "CASE-SD-0142",
+  "criteria": [
+    {
+      "id": "AC-BR01-01",
+      "requirementId": "BR-01",
+      "statement": "When an order is below 250k and credit is healthy, the system shall release it automatically.",
+      "priority": "high"
+    },
+    {
+      "id": "AC-BR02-01",
+      "requirementId": "BR-02",
+      "statement": "When an order exceeds 250k and credit is healthy, the system shall route it for approval before release.",
+      "priority": "critical"
+    },
+    {
+      "id": "AC-BR03-01",
+      "requirementId": "BR-03",
+      "statement": "When S/4 Credit Management blocks an order, the system shall preserve the credit block.",
+      "priority": "critical"
+    },
+    {
+      "id": "AC-CFG05-01",
+      "requirementId": "CFG-05",
+      "statement": "When the sales organization is 2000, the system shall route approval to CREDIT_B.",
+      "priority": "high"
+    }
+  ]
+}

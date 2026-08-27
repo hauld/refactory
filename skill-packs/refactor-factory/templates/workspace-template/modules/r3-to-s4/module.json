@@ -1,0 +1,32 @@
+{
+  "moduleId": "MOD-R3-S4",
+  "name": "R/3 to S/4HANA",
+  "version": "1.0",
+  "workspaceTemplate": "workspace-template",
+  "sourceProfile": "abap-r3-ecc",
+  "targetProfile": "s4-abap",
+  "modePolicy": "route-per-case",
+  "scope": "ABAP custom code and dependent business process slices",
+  "owners": {
+    "business": "TBD",
+    "technical": "TBD",
+    "quality": "TBD"
+  },
+  "policies": [
+    "preserve-r3-source-as-immutable-baseline",
+    "standard-first-and-clean-core",
+    "released-api-and-extension-point-preference",
+    "validate-object-and-end-to-end-module-behavior",
+    "transport-and-rollback-required"
+  ],
+  "defaultSkills": [
+    "refactor-case-routing",
+    "source-discovery",
+    "intent-modeling",
+    "target-blueprint",
+    "target-slice",
+    "complete-change-generation",
+    "change-validation",
+    "release-trace"
+  ]
+}
